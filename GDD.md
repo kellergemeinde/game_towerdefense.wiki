@@ -41,8 +41,8 @@ ________________
 
 
 
-Overview
-Offene Punkte
+*Overview
+*Offene Punkte
 Theme / Setting / Genre
 Core Gameplay Mechanics Brief
 Targeted platforms
