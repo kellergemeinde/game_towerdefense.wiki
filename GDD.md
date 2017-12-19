@@ -42,6 +42,7 @@ ________________
 
 
 Overview
+Offene Punkte
 Theme / Setting / Genre
 Core Gameplay Mechanics Brief
 Targeted platforms
@@ -65,7 +66,6 @@ Sound
 Code
 Animation
 Schedule
-Offene Punkte
 <Prototyp Spielfeld und Objekte>
 <Erstellung von UI, Objekten, Sounds und Einbindung dieser>
 <Abschluss des Kernspiels>
@@ -74,6 +74,10 @@ Offene Punkte
 
 ________________
 Overview
+* Offene Punkte
+   * fasio dfd
+   * sdopg sdgg sd g
+
 * Theme / Setting / Genre
    * Tower Defense
    * Echtzeit-Strategie
