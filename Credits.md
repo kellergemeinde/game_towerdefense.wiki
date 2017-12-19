@@ -1,0 +1,1 @@
+[Credits am 19.12.17](https://docs.google.com/spreadsheets/d/1hVjnzcHsI0bHORX0vpcH5w5a33s9lMmUt2kkeL94eZE/edit#gid=0&range=A1:E67)
