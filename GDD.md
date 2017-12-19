@@ -1,74 +1,73 @@
 Kellermächte
 Kellermächte
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Revision: 1.0.1
 
-
-
-
 ________________
-
 
 License 
 
-
 -Diverse Gratis-Lizenzen für Unity, Blender ec.
-
-
-
 
 ________________
 
 
+Overview
 
+Offene Punkte
 
-*Overview
-*Offene Punkte
 Theme / Setting / Genre
+
 Core Gameplay Mechanics Brief
+
 Targeted platforms
+
 Monetization model (Brief/Document)
+
 Project Scope
+
 Influences (Brief)
+
 The Elevator Pitch
+
 Project Description (Brief)
+
 Project Description (Detailed)
+
 What sets this project apart?
+
 Core Gameplay Mechanics (Detailed)
+
 Story and Gameplay
+
 Story (Brief)
+
 Story (Detailed)
+
 Gameplay (Brief)
+
 Gameplay (Detailed)
+
 Assets Needed
+
 2D
+
 3D
+
 Sound
+
 Code
+
 Animation
+
 Schedule
+
 <Prototyp Spielfeld und Objekte>
+
 <Erstellung von UI, Objekten, Sounds und Einbindung dieser>
+
 <Abschluss des Kernspiels>
+
 <Erstellung zusätzlicher Features>
 
 
