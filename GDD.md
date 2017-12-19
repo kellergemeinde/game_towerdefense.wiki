@@ -345,9 +345,6 @@ Schedule
 [a]Sprich es gibt ein Game Over für Spieler?
 Oder werden Ressourcen geplündert?
 
-Offene Punkt
-*
-
 Bitte detaillierte version verfassen!
 [b]Vorschlag: Würde den typischen RTS Kampf verwenden. Ergo, Truppen greifen Ziele in Reichweite an und verursachen abhängig von eigenen und gegnerischen Attributen Schaden/Effekte. Kompletter Verzicht auf RNG.
 [c]Vorschlag: Truppenbonus ab gewisser anzahl von z.b. 5 (erhöhte geschwindigkeit, mehr shcaden,...)
