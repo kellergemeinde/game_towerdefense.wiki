@@ -1,7 +1,7 @@
 Kellermächte
 Kellermächte
 
-Revision: 1.0.1
+Revision: 1.0.2
 
 ________________
 
@@ -12,7 +12,7 @@ License
 ________________
 
 
-Overview
+**Overview**
 
 Offene Punkte
 
