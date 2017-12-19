@@ -49,17 +49,17 @@ ________________
 
 **18. Assets Needed**
 
-**18.1 2D**
+* 2D
 
-**18.2 3D**
+* 3D
 
-**18.3 Sound**
+* Sound
 
-**18.4 Code**
+* Code
 
-**18.5 Animation**
+* Animation
 
-**18.6 Schedule**
+* Schedule
 
 **19. <Prototyp Spielfeld und Objekte>**
 
