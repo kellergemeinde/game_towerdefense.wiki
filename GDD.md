@@ -1,74 +1,73 @@
-Kellermächte
-Kellermächte
+# **Kellermächte**
 
-Revision: 1.0.2
+*Revision: 1.0.2*
 
 ________________
 
-License 
+*License *
 
 -Diverse Gratis-Lizenzen für Unity, Blender ec.
 
 ________________
 
 
-**Overview**
+## **Overview**
 
-Offene Punkte
+**1. Offene Punkte**
 
-Theme / Setting / Genre
+**2. Theme / Setting / Genre**
 
-Core Gameplay Mechanics Brief
+**3. Core Gameplay Mechanics Brief**
 
-Targeted platforms
+**4. Targeted platforms**
 
-Monetization model (Brief/Document)
+**5. Monetization model (Brief/Document)**
 
-Project Scope
+**6. Project Scope**
 
-Influences (Brief)
+**7. Influences (Brief)**
 
-The Elevator Pitch
+**8. The Elevator Pitch**
 
-Project Description (Brief)
+**9. Project Description (Brief)**
 
-Project Description (Detailed)
+**10. Project Description (Detailed)**
 
-What sets this project apart?
+**11. What sets this project apart?**
 
-Core Gameplay Mechanics (Detailed)
+**12. Core Gameplay Mechanics (Detailed)**
 
-Story and Gameplay
+**13. Story and Gameplay**
 
-Story (Brief)
+**14. Story (Brief)**
 
-Story (Detailed)
+**15. Story (Detailed)**
 
-Gameplay (Brief)
+**16. Gameplay (Brief)**
 
-Gameplay (Detailed)
+**17. Gameplay (Detailed)**
 
-Assets Needed
+**18. Assets Needed**
 
-2D
+**18.1 2D**
 
-3D
+**18.2 3D**
 
-Sound
+**18.3 Sound**
 
-Code
+**18.4 Code**
 
-Animation
+**18.5 Animation**
 
-Schedule
+**18.6 Schedule**
 
-<Prototyp Spielfeld und Objekte>
+**19. <Prototyp Spielfeld und Objekte>**
 
-<Erstellung von UI, Objekten, Sounds und Einbindung dieser>
+**20. <Erstellung von UI, Objekten, Sounds und Einbindung dieser>**
 
-<Abschluss des Kernspiels>
+**21. <Abschluss des Kernspiels>**
 
-<Erstellung zusätzlicher Features>
+**22. <Erstellung zusätzlicher Features>**
 
 
 ________________
