@@ -4,7 +4,7 @@
 
 ________________
 
-*License *
+*License*
 
 -Diverse Gratis-Lizenzen für Unity, Blender ec.
 
