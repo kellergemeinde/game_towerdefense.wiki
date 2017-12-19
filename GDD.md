@@ -65,6 +65,7 @@ Sound
 Code
 Animation
 Schedule
+Offene Punkte
 <Prototyp Spielfeld und Objekte>
 <Erstellung von UI, Objekten, Sounds und Einbindung dieser>
 <Abschluss des Kernspiels>
@@ -340,6 +341,8 @@ Schedule
 [a]Sprich es gibt ein Game Over für Spieler?
 Oder werden Ressourcen geplündert?
 
+Offene Punkt
+*
 
 Bitte detaillierte version verfassen!
 [b]Vorschlag: Würde den typischen RTS Kampf verwenden. Ergo, Truppen greifen Ziele in Reichweite an und verursachen abhängig von eigenen und gegnerischen Attributen Schaden/Effekte. Kompletter Verzicht auf RNG.
