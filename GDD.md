@@ -69,12 +69,12 @@ ________________
 
 * <Erstellung zusätzlicher Features>
 
+________________
+## 1. Offene Punkte
+* Lobby System
 
 ________________
-Overview
-* Offene Punkte
-   * fasio dfd
-   * sdopg sdgg sd g
+## 2. Overview
 
 * Theme / Setting / Genre
    * Tower Defense
@@ -147,7 +147,7 @@ Das Spiel Kellermächte wird über Discord als Kommunikationsmedium und Trello a
 ________________
 
 
-What sets this project apart?
+## 3. What sets this project apart?
    * <Reason #1>
    * <Reason #2>
    * <Reason #3>
@@ -201,7 +201,7 @@ ________________
 
 
 
-Story and Gameplay
+## 4. Story and Gameplay
 * Story (Brief)
    * Dicke schwitzende Klischeepr0grammer bekämpfen sich von ihrem Keller aus in einem Meme-War auf dem Imageboard pr0gramm
 
@@ -226,7 +226,7 @@ Story and Gameplay
 ________________
 
 
-Assets Needed
+## 5. Assets Needed
 * 2D
    * Texturen
       * Umgebungstexturen
@@ -311,7 +311,10 @@ Assets Needed
          * Geschützdrehung
          * Aufbauanimation des Turms
          * Feueranimation für beschädigte Türme
-Schedule
+
+________________
+
+## 6. Schedule
 * <Prototyp Spielfeld und Objekte>
    * Dauer: 3-4 Tage
       * Map mit Kellern und Labyrinth existiert
