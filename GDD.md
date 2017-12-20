@@ -61,13 +61,13 @@ ________________
 
 **6. Schedule**
 
-* <Prototyp Spielfeld und Objekte>
+* Prototyp Spielfeld und Objekte
 
-* <Erstellung von UI, Objekten, Sounds und Einbindung dieser>
+* Erstellung von UI, Objekten, Sounds und Einbindung dieser
 
-* <Abschluss des Kernspiels>
+* Abschluss des Kernspiels
 
-* <Erstellung zusätzlicher Features>
+* Erstellung zusätzlicher Features
 
 ________________
 ## 1. Offene Punkte
