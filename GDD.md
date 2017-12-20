@@ -1,4 +1,5 @@
 # **Kellermächte**
+_Game Design Document_
 
 *Revision: 1.0.2*
 
