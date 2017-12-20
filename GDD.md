@@ -93,7 +93,6 @@ ________________
    * Windows
    * Mac
    * Linux
-   * Android??
 
 
 * Monetization model (Brief/Document) 
@@ -102,38 +101,37 @@ ________________
 
 
 * Project Scope 
-   * <Game Time Scale>
+   * Game Time Scale
       * Geldkosten:
       * Zeitkosten: ca. ein Monat Gesamtzeit
-   * <Team Size>
-      * <Audio Team>
-         * <Team Member Name>
+   * Team Size
+      * Audio Team
+         * Team Member Name
             * /What does he/she do?/
-            * <Cost to employ them full time or part time>
-            * <etc.>
+            * Cost to employ them full time or part time
          * /List as many team members as you need to/
-      * <Design Team>
-      * <Artist Team>
-      * <Coding Team>
+      * Design Team
+      * Artist Team
+      * Coding Team
          * Ramón
             * Multiplayer
             * Code Review
    * Keine Kosten für Lizenzen, Hardware, sonstiges
-   * <Total Costs with breakdown>
+   * Total Costs with breakdown
 
 
 * Influences (Brief)
-   * <pr0gramm>
+   * pr0gramm
       * Website
       * Thematik des Spiels bezieht sich alleine auf die Meme-Welt des Imageboards, andere Einflüsse ergeben sich daraus.
 
 
 * The Elevator Pitch
-<A one sentence pitch for your game>
+A one sentence pitch for your game
 /Pretend that you are pitching your game to an executive in an elevator.  You have less than 60 seconds./
 (siehe Core Gameplay Mechanics)
 * Project Description (Brief)
-<Two-Three paragraph description>
+(Two-Three paragraph description)
 
 
 * Project Description (Detailed)
@@ -148,26 +146,25 @@ ________________
 
 
 ## 3. What sets this project apart?
-   * <Reason #1>
-   * <Reason #2>
-   * <Reason #3>
-   * <Reason #4>
-   * <etc.>
+   * Reason #1
+   * Reason #2
+   * Reason #3
+   * Reason #4
 
 
 * Core Gameplay Mechanics (Detailed)
-   * <Labyrinth/Spielfläche> // Mehr Infos werden gebraucht bevor production begin
-      * 2D/2.5D/3D?
-   * <Einheitenbewegung>
+   * Labyrinth/Spielfläche
+      * 3D
+   * Einheitenbewegung
       * Truppen können sich in den Gängen frei bewegen
          * Manuell steuerbar
          * Verschiedene einfache Verhaltensmuster (Ressourcenabbau und transport, Patroullie, Evasive/Defensive/Aggressive Verhaltensmuster)
-      * <How it works> /Describe in 2 Paragraphs or less/[b]
-   * <Truppenkampf>
+      * How it works /Describe in 2 Paragraphs or less/[b]
+   * Truppenkampf
       * Einheiten bekämpfen sich bei Aufeinandertreffen
       * Schaden, Leben, Rüstungspunkte (Schadensverminderung durch Rüstung a la Starcraft: 1 Rüstungspunkt = 1 weniger Schaden pro Treffer)
-      * <How it works> /Describe in 2 Paragraphs or less/
-   * <Einheiten>
+      * How it works /Describe in 2 Paragraphs or less/
+   * Einheiten
       * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit, Bewegungsgeschwindigkeit, Rüstung und Tragekapazität
       * Verschiedene Einheitentypen existieren mit unterschiedlichen Fähigkeiten und Kosten
          * -Liste mit Typen-[c]
@@ -179,19 +176,19 @@ ________________
                * Schwach, primärer Zweck sollte Beseitigung von Türmen sein
       * Einheiten spawnen immer aus dem Keller
       * Einheitenupgrades?
-   * <Türme>
+   * Türme
       * Türme können auf erhöhtem Terrain platziert werden[f]
       * Türme müssen durch anwesende Arbeiter gebaut werden (Baugeschwindigkeit vs instant Bau?)
       * Türme haben die Werte Schaden, Frequenz und Reichweite und beschießen feindliche Truppen (mit Minus)
       * Verschiedene Turmvarianten?
       * Turmupgrades?
       * Tower Focus (first/last/Strong)
-      * <How it works> /Describe in 2 Paragraphs or less/
-   * <Ressourcenabbau und Verwaltung>
+      * How it works /Describe in 2 Paragraphs or less/
+   * Ressourcenabbau und Verwaltung
       * Arbeiter bauen Plus ab
          * Dieses muss erst zum Keller geliefert werden
       * Blus wird als Benis (digital) gespeichert
-      * <How it works> /Describe in 2 Paragraphs or less/
+      * How it works /Describe in 2 Paragraphs or less/
    * Mehrspieler/KI
       * Wahlweise Spiel gegen Mehrspieler oder KI (oder beides)
          * Lokaler Multiplayer/Lan/Internet
@@ -315,14 +312,14 @@ ________________
 ________________
 
 ## 6. Schedule
-* <Prototyp Spielfeld und Objekte>
+* Prototyp Spielfeld und Objekte
    * Dauer: 3-4 Tage
       * Map mit Kellern und Labyrinth existiert
       * Bewegbare Einheiten und Türme sind erstellt
       * Kampf und Abbausystem rudimentär implementiert
 
 
-* <Erstellung von UI, Objekten, Sounds und Einbindung dieser>
+* Erstellung von UI, Objekten, Sounds und Einbindung dieser
    * Dauer: Eine Woche
       * Menü und Bedienoberfläche für Spieler
       * Graphische Objekte für Einheiten, Türme und Terrain
@@ -330,7 +327,7 @@ ________________
       * Anbindung und Test der Sounds und Objekte im Spiel
 
 
-* <Abschluss des Kernspiels>
+* Abschluss des Kernspiels
    * Dauer: 2-4 Wochen
       * Generelle Spielbarkeit des Spiels ist erreicht
       * Einheitenbewegung funktioniert reibungslos
@@ -338,7 +335,7 @@ ________________
       * Einbindung der Sounds und Grafiken ist optimiert
 
 
-* <Erstellung zusätzlicher Features>
+* Erstellung zusätzlicher Features
    * Undefinierte Dauer
       * Verwirklichung zusätzlicher Ideen
       * “Quality of Life” Verbesserungen
