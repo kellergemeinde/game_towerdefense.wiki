@@ -72,6 +72,9 @@ ________________
 ________________
 ## 1. Offene Punkte
 * Lobby System
+   * Design
+
+* External Producer finden
 
 ________________
 ## 2. Overview
@@ -95,29 +98,44 @@ ________________
    * Linux
 
 
-* Monetization model (Brief/Document) 
+* Monetization model
    * Keine Monetarisierung
    * Projekt wird Open Source
 
 
 * Project Scope 
    * Game Time Scale
-      * Geldkosten:
+      * Geldkosten: 0€
       * Zeitkosten: ca. ein Monat Gesamtzeit
    * Team Size
       * Audio Team
-         * Team Member Name
-            * /What does he/she do?/
-            * Cost to employ them full time or part time
-         * /List as many team members as you need to/
+         * Astartas
+            * Lead Audio
       * Design Team
+         * DezzArt
+            * Lead Designer
+         * Sentoris
+            * Lead Designer
       * Artist Team
+         * Nalwynn
+            * Lead Artist
+         * Thyrean
+            * Co-Lead Artist
       * Coding Team
          * Ramón
             * Multiplayer
             * Code Review
+         * Alexander
+            * Lead Programmer
+      * Producer
+         * dornhoeschen
+         * Phil
+      * Creative Director
+         * Schmidt
+         * Zellor
+      * External Producer
+         * ?
    * Keine Kosten für Lizenzen, Hardware, sonstiges
-   * Total Costs with breakdown
 
 
 * Influences (Brief)
@@ -135,7 +153,7 @@ A one sentence pitch for your game
 
 
 * Project Description (Detailed)
-Das Spiel Kellermächte wird über Discord als Kommunikationsmedium und Trello als Aufgabenboard umgesetzt. Jegliche Arbeit basiert auf freiwilliger Basis und wird nach Scrum umgesetzt. Es wird keine festen Phasen geben, da Arbeitszeiten und Aufgabenannahme willkürlich von den Projektteilnehmern  bestimmt werden. 
+Das Spiel Kellermächte wird über Discord als Kommunikationsmedium und github als Aufgabenboard umgesetzt. Jegliche Arbeit basiert auf freiwilliger Basis und wird nach Scrum umgesetzt. Es wird keine festen Phasen geben, da Arbeitszeiten und Aufgabenannahme willkürlich von den Projektteilnehmern  bestimmt werden. 
 
 
 
