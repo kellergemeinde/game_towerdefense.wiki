@@ -10,44 +10,43 @@ ________________
 
 ________________
 
-
-## **Overview**
-
 **1. Offene Punkte**
 
-**2. Theme / Setting / Genre**
+**2. Overview**
 
-**3. Core Gameplay Mechanics Brief**
+* Theme / Setting / Genre
 
-**4. Targeted platforms**
+* Core Gameplay Mechanics Brief
 
-**5. Monetization model (Brief/Document)**
+* Targeted platforms
 
-**6. Project Scope**
+* Monetization model (Brief/Document)
 
-**7. Influences (Brief)**
+* Project Scope
 
-**8. The Elevator Pitch**
+* Influences (Brief)
 
-**9. Project Description (Brief)**
+* The Elevator Pitch
 
-**10. Project Description (Detailed)**
+* Project Description (Brief)
 
-**11. What sets this project apart?**
+* Project Description (Detailed)
 
-**12. Core Gameplay Mechanics (Detailed)**
+**3. What sets this project apart?**
 
-**13. Story and Gameplay**
+* Core Gameplay Mechanics (Detailed)
 
-**14. Story (Brief)**
+**4. Story and Gameplay**
 
-**15. Story (Detailed)**
+* Story (Brief)
 
-**16. Gameplay (Brief)**
+* Story (Detailed)
 
-**17. Gameplay (Detailed)**
+* Gameplay (Brief)
 
-**18. Assets Needed**
+* Gameplay (Detailed)
+
+**5. Assets Needed**
 
 * 2D
 
@@ -59,15 +58,15 @@ ________________
 
 * Animation
 
-* Schedule
+**6. Schedule**
 
-**19. <Prototyp Spielfeld und Objekte>**
+* <Prototyp Spielfeld und Objekte>
 
-**20. <Erstellung von UI, Objekten, Sounds und Einbindung dieser>**
+* <Erstellung von UI, Objekten, Sounds und Einbindung dieser>
 
-**21. <Abschluss des Kernspiels>**
+* <Abschluss des Kernspiels>
 
-**22. <Erstellung zusätzlicher Features>**
+* <Erstellung zusätzlicher Features>
 
 
 ________________
