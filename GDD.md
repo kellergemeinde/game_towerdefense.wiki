@@ -76,6 +76,13 @@ ________________
 
 * External Producer finden
 
+* Einheiten upgrades
+
+* Türme
+   * Upgrades
+   * Tower Focus (first/last/Strong)???
+   * Verschiedene Varianten
+
 ________________
 ## 2. Overview
 
@@ -177,40 +184,35 @@ ________________
       * Truppen können sich in den Gängen frei bewegen
          * Manuell steuerbar
          * Verschiedene einfache Verhaltensmuster (Ressourcenabbau und transport, Patroullie, Evasive/Defensive/Aggressive Verhaltensmuster)
-      * How it works /Describe in 2 Paragraphs or less/[b]
+      * Alle Einheiten verfügen über die einfachen Verhaltensmuster
    * Truppenkampf
       * Einheiten bekämpfen sich bei Aufeinandertreffen
       * Schaden, Leben, Rüstungspunkte (Schadensverminderung durch Rüstung a la Starcraft: 1 Rüstungspunkt = 1 weniger Schaden pro Treffer)
       * How it works /Describe in 2 Paragraphs or less/
    * Einheiten
-      * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit, Bewegungsgeschwindigkeit, Rüstung und Tragekapazität
+      * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung und Tragekapazität
       * Verschiedene Einheitentypen existieren mit unterschiedlichen Fähigkeiten und Kosten
-         * -Liste mit Typen-[c]
-            * Arbeiter[d]
-            * Kämpfer
-               * “Berserker”
+         * Typen
+            * Arbeiter[d] (Worker)
+            * Kämpfer (Soldier)
+               * “Berserker” (Berserker)
                * “Tank”
-            * Fernkämpfer[e]
+            * Fernkämpfer[e] (Archer)
                * Schwach, primärer Zweck sollte Beseitigung von Türmen sein
       * Einheiten spawnen immer aus dem Keller
-      * Einheitenupgrades?
    * Türme
       * Türme können auf erhöhtem Terrain platziert werden[f]
       * Türme müssen durch anwesende Arbeiter gebaut werden (Baugeschwindigkeit vs instant Bau?)
       * Türme haben die Werte Schaden, Frequenz und Reichweite und beschießen feindliche Truppen (mit Minus)
-      * Verschiedene Turmvarianten?
-      * Turmupgrades?
       * Tower Focus (first/last/Strong)
-      * How it works /Describe in 2 Paragraphs or less/
    * Ressourcenabbau und Verwaltung
       * Arbeiter bauen Plus ab
          * Dieses muss erst zum Keller geliefert werden
       * Blus wird als Benis (digital) gespeichert
-      * How it works /Describe in 2 Paragraphs or less/
    * Mehrspieler/KI
       * Wahlweise Spiel gegen Mehrspieler oder KI (oder beides)
-         * Lokaler Multiplayer/Lan/Internet
-         * Steuerung bei lokalem Multiplayer
+         * Lan/Internet
+
 ________________
 
 
