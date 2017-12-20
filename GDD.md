@@ -83,6 +83,10 @@ ________________
    * Tower Focus (first/last/Strong)???
    * Verschiedene Varianten
 
+* Spielende?
+   * Durch zerstören des gegnerischen Kellers?
+   * Durch infiltrieren des gegnerischen Keller mit einer Dirne?
+
 ________________
 ## 2. Overview
 
@@ -193,15 +197,15 @@ ________________
       * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung und Tragekapazität
       * Verschiedene Einheitentypen existieren mit unterschiedlichen Fähigkeiten und Kosten
          * Typen
-            * Arbeiter[d] (Worker)
+            * Arbeiter (Worker)
             * Kämpfer (Soldier)
                * “Berserker” (Berserker)
                * “Tank”
-            * Fernkämpfer[e] (Archer)
+            * Fernkämpfer (Archer)
                * Schwach, primärer Zweck sollte Beseitigung von Türmen sein
       * Einheiten spawnen immer aus dem Keller
    * Türme
-      * Türme können auf erhöhtem Terrain platziert werden[f]
+      * Türme können auf erhöhtem Terrain platziert werden
       * Türme müssen durch anwesende Arbeiter gebaut werden (Baugeschwindigkeit vs instant Bau?)
       * Türme haben die Werte Schaden, Frequenz und Reichweite und beschießen feindliche Truppen (mit Minus)
       * Tower Focus (first/last/Strong)
@@ -262,9 +266,9 @@ ________________
 
 
 * 3D
-   * Character List
-      * Einheit #1
-      * Einheit #2
+   * Unit List
+      * Soldier
+      * Archer
       * Einheit #3
       * etc.
    * Environmental Art Lists
@@ -304,11 +308,10 @@ ________________
       * KI
    * Türme Scripts
       * KI
-   * Player Pawn
    * Player Controller
    * Ambient Scripts (Runs in the background)
       * Physics
-   * Spieler KI
+   * Gegner KI
 
 
 * Animation
@@ -360,17 +363,14 @@ ________________
       * Verwirklichung zusätzlicher Ideen
       * “Quality of Life” Verbesserungen
       * Etc.
-[a]Sprich es gibt ein Game Over für Spieler?
-Oder werden Ressourcen geplündert?
 
-Bitte detaillierte version verfassen!
-[b]Vorschlag: Würde den typischen RTS Kampf verwenden. Ergo, Truppen greifen Ziele in Reichweite an und verursachen abhängig von eigenen und gegnerischen Attributen Schaden/Effekte. Kompletter Verzicht auf RNG.
-[c]Vorschlag: Truppenbonus ab gewisser anzahl von z.b. 5 (erhöhte geschwindigkeit, mehr shcaden,...)
-[d]Vorschlag: Eine schnelle, schwache Einheit, die zum flankieren oder schnellem Abfangen feindlicher Truppen genutzt werden soll.
-[e]Vorschlag 2 Arten Fernkämpfer:
+Vorschlag: Würde den typischen RTS Kampf verwenden. Ergo, Truppen greifen Ziele in Reichweite an und verursachen abhängig von eigenen und gegnerischen Attributen Schaden/Effekte. Kompletter Verzicht auf RNG.
+Vorschlag: Truppenbonus ab gewisser anzahl von z.b. 5 (erhöhte geschwindigkeit, mehr shcaden,...)
+Vorschlag: Eine schnelle, schwache Einheit, die zum flankieren oder schnellem Abfangen feindlicher Truppen genutzt werden soll.
+Vorschlag 2 Arten Fernkämpfer:
 -Normaler "Bogenschütze" für Einheitenkampf mit seeeehr wenig Schaden an Türmen, Autofokus liegt auch auf Einheiten
 -Kanone für die Türme mit Multiplikator Schaden auf Türme
 Autofokus auf Türme und falls sie manuell umgestellt wird auf Einheiten zu schießen als breites Projektil in engem Gang mit Friendly Fire
-[f]Vorschlag:Eventuell könnte man Mauern in den "Schluchten" errichten um die Bewegungen des Gegners zu lenken, bzw auszubremsen.
-[g]Bitte nicht beschreiben was RTS ist. Für die erste phase reicht aus zu beschreiben was der Spieler machen soll, in stichpunkten.
+Vorschlag:Eventuell könnte man Mauern in den "Schluchten" errichten um die Bewegungen des Gegners zu lenken, bzw auszubremsen.
+Bitte nicht beschreiben was RTS ist. Für die erste phase reicht aus zu beschreiben was der Spieler machen soll, in stichpunkten.
 So das aus diesen stichpunkten Pre-Alpha game elemente erstellt werden können.
