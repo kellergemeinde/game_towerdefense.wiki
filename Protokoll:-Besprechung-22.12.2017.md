@@ -1,9 +1,11 @@
 # Anwesenheit
+* Fkscorpion
 * Aldimensch
 * Kossinator
 * bl4ack
 * dornhoeschen
 * Garegos
+* Michael
 * Janoush
 * SchmidtsKeller
 * Sentoris
@@ -18,6 +20,8 @@
 * Contribution-Guidelines
 * Code-of-Conduct
 * Licence
+* Registry Pattern
+* Pair Programming
 
 # Fragen
 Soll ein globaler Namespace für alle Scripte verwendet werden?
@@ -29,4 +33,29 @@ Sollen Behaviour in sich geschlossen sein?
 Ordner-Struktur
 - Wird erstellt. Ein Wiki-Eintrag wird für zur Erläuterung wird erstellt.
 
+zentraler Game-Controller
+- Wird angelegt.
 
+Controller
+- Beispiele 
+`Project.Camera.Controller`, `Project.Terrain.Controller`, `Project.Controller`
+`Project.Camera.CameraController`, `Project.Terrain.TerrainController`, `Project.ProjectController`
+
+Unter welcher Lizenz wird entwickelt?
+- MIT
+- Apache 2.0
+- CLA
+- CAA
+- Dornhoeschen wird sich damit beschäftigten.
+
+Wie umfangreich sollten Issues sein?
+- Issues sollten als Paket aus mehreren zusammen hängenden Aufgaben erstellen.
+- Kategorien mit vielen Issues werden in speraten Projekten gebündelt.
+
+Wie viele Informationen sollten / müssen in einem Issue enthalten sein?
+- Akzeptanz Kriterien sollten definiert werden.
+- User-Story definieren oder Task-Liste beifügen.
+
+Welches Schema für Beschriftung soll genutzt werden.
+* "Group: Title oder "[Group] Title"
+* Group: Title wird genutzt.
