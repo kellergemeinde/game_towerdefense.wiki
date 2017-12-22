@@ -63,3 +63,19 @@ Welches Schema für Beschriftung soll genutzt werden.
 Welche Kriterien sollte es für Reviews geben?
 * Mindestens 2 Reviews und erfolgreicher Builds.
 * Dornhoeschen wird sich mit der Konfiguration beschäftigen.
+
+Eigenes Event-System um auf UI Elemente zu binden?
+* Ja, ist gewünscht.
+
+Soll ein Wrapper für Input implementiert werden?
+* Ja, ist gewünscht.
+
+Wie wird das UI organisiert?
+* Interface Elemente werden in einzelnen Prefabs gepflegt.
+* Ein UI-Controller sollte implementiert werden.
+
+Soll Networking implementiert werden?
+* Ja, soll es.
+
+Soll eine simple KI implementiert werden?
+* Ja, soll es.
