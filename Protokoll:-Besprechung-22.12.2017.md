@@ -50,12 +50,12 @@ Unter welcher Lizenz wird entwickelt?
 
 Wie umfangreich sollten Issues sein?
 - Issues sollten als Paket aus mehreren zusammen hängenden Aufgaben erstellen.
-- Kategorien mit vielen Issues werden in speraten Projekten gebündelt.
+- Kategorien mit vielen Issues werden in separaten Projekten gebündelt.
 
 Wie viele Informationen sollten / müssen in einem Issue enthalten sein?
 - Akzeptanz Kriterien sollten definiert werden.
-- User-Story definieren oder Task-Liste beifügen.
+- `User-Story` definieren oder `Task-Liste` beifügen.
 
 Welches Schema für Beschriftung soll genutzt werden.
-* "Group: Title oder "[Group] Title"
-* Group: Title wird genutzt.
+* `Group: Title` oder `[Group] Title`
+* Es wurde sich für `Group: Title` entschieden.
