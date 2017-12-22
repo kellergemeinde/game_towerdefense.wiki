@@ -15,6 +15,7 @@
 * Zellor2
 
 # Zusammenfassung
+In dieser Besprechung sollen offene technische und story-spezifische Fragen gestellt werden um initale Issues für die Entwicklung zu erstellen. Fragen sind in Reihenfolge der Besprechung gelistet.
 
 # Notizen
 * Contribution-Guidelines
