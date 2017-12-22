@@ -77,5 +77,26 @@ Wie wird das UI organisiert?
 Soll Networking implementiert werden?
 * Ja, soll es.
 
+Über welche Library soll das Networking implementiert werden?
+* UNet + dedizierter Server
+
 Soll eine simple KI implementiert werden?
 * Ja, soll es.
+
+Sollen Bewegungen über eigene Algorithmen erledigt werden Untiy's NavMesh?
+* Es soll initial über NavMesh umgesetzt werden.
+
+Was soll zur Entscheidungsfindung verwendet werden?
+* Finite-State-Maschine oder Behavior Tree?
+* Es wird eine Finite-State-Maschine implementiert.
+
+Soll Multi-Threading implementiert werden?
+* Nein, für den Anfang werden Coroutinen verwendet.
+* Multi-Threading kann nachträglich implementieren, bei Bedarf.
+
+Soll es prozedurale Funktionalitäten haben?
+* Ja, das Spielfeld soll später prozedural generiert werden.
+* Rohstoff-Verteilung
+
+Soll das Spiel mehrsprachig sein oder nicht?
+* Mehrsprachigkeit soll eingebunden werden, allerdings für den Start nur mit einer Sprache.
