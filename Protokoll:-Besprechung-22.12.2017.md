@@ -14,6 +14,9 @@
 * Whup
 * Zellor2
 
+# Schriftführung
+* Kossinator
+
 # Zusammenfassung
 In dieser Besprechung sollen offene technische und story-spezifische Fragen gestellt werden um initale Issues für die Entwicklung zu erstellen. Fragen sind in Reihenfolge der Besprechung gelistet.
 
@@ -25,6 +28,7 @@ In dieser Besprechung sollen offene technische und story-spezifische Fragen gest
 * Pair Programming
 
 # Fragen
+## Technisches
 ### Soll ein globaler Namespace für alle Scripte verwendet werden?
 - Ja, der verwendete Namespace heißt `Project`.
 
@@ -96,3 +100,5 @@ In dieser Besprechung sollen offene technische und story-spezifische Fragen gest
 
 ### Soll das Spiel mehrsprachig sein oder nicht?
 * Mehrsprachigkeit soll eingebunden werden, allerdings für den Start nur mit einer Sprache.
+
+## Story & Gameplay
