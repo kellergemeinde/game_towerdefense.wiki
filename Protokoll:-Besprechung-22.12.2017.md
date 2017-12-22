@@ -25,27 +25,22 @@
 
 # Fragen
 Soll ein globaler Namespace für alle Scripte verwendet werden?
-- Ja der Namespace ist "Project".
+- Ja, der verwendete Namespace heißt `Project`.
 
 Sollen Behaviour in sich geschlossen sein?
-- Ein Wiki-Eintrag mit Best-Practice ist erwünscht.
+- Ja, zusätzliche wir ein Wiki-Eintrag mit `Best-Practices` erstellt.
 
 Ordner-Struktur
-- Wird erstellt. Ein Wiki-Eintrag wird für zur Erläuterung wird erstellt.
+- Wird erstellt. Ein Wiki-Eintrag wird zum besserem Verständnis erstellt.
 
-zentraler Game-Controller
-- Wird angelegt.
+Soll es einen zentralen Game-Controller geben?
+- Ja, soll es.
 
-Controller
-- Beispiele 
-`Project.Camera.Controller`, `Project.Terrain.Controller`, `Project.Controller`
-`Project.Camera.CameraController`, `Project.Terrain.TerrainController`, `Project.ProjectController`
+Wie sollen `Controller` im Namespace organisiert werden?
+- Die Controller sollen nach dem Beispiel `Project.Camera.CameraController` erstellt werden.
 
 Unter welcher Lizenz wird entwickelt?
-- MIT
-- Apache 2.0
-- CLA
-- CAA
+- Zur Auswahl stehen gegenwärtig: `MIT`, `Apache 2.0`, `CLA`, `CAA`.
 - Dornhoeschen wird sich damit beschäftigten.
 
 Wie umfangreich sollten Issues sein?
@@ -71,28 +66,28 @@ Soll ein Wrapper für Input implementiert werden?
 * Ja, ist gewünscht.
 
 Wie wird das UI organisiert?
-* Interface Elemente werden in einzelnen Prefabs gepflegt.
+* Interface Elemente werden in einzelnen `Prefabs` gepflegt.
 * Ein UI-Controller sollte implementiert werden.
 
 Soll Networking implementiert werden?
 * Ja, soll es.
 
 Über welche Library soll das Networking implementiert werden?
-* UNet + dedizierter Server
+* `UNet` + dedizierter Server
 
 Soll eine simple KI implementiert werden?
 * Ja, soll es.
 
-Sollen Bewegungen über eigene Algorithmen erledigt werden Untiy's NavMesh?
-* Es soll initial über NavMesh umgesetzt werden.
+Sollen Bewegungen über eigene Algorithmen erledigt werden Untiy's `NavMesh`?
+* Es soll initial über `NavMesh` umgesetzt werden.
 
 Was soll zur Entscheidungsfindung verwendet werden?
-* Finite-State-Maschine oder Behavior Tree?
-* Es wird eine Finite-State-Maschine implementiert.
+* `Finite-State-Maschine` oder `Behavior Tree`?
+* Es wird eine `Finite-State-Maschine` implementiert.
 
-Soll Multi-Threading implementiert werden?
-* Nein, für den Anfang werden Coroutinen verwendet.
-* Multi-Threading kann nachträglich implementieren, bei Bedarf.
+Soll `Multi-Threading` implementiert werden?
+* Nein, für den Anfang werden `Coroutinen` verwendet.
+* `Multi-Threading` kann nachträglich implementieren, bei Bedarf.
 
 Soll es prozedurale Funktionalitäten haben?
 * Ja, das Spielfeld soll später prozedural generiert werden.
