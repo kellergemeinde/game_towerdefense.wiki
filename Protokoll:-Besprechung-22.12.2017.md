@@ -59,3 +59,7 @@ Wie viele Informationen sollten / müssen in einem Issue enthalten sein?
 Welches Schema für Beschriftung soll genutzt werden.
 * `Group: Title` oder `[Group] Title`
 * Es wurde sich für `Group: Title` entschieden.
+
+Welche Kriterien sollte es für Reviews geben?
+* Mindestens 2 Reviews und erfolgreicher Builds.
+* Dornhoeschen wird sich mit der Konfiguration beschäftigen.
