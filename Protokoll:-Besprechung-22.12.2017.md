@@ -26,6 +26,8 @@ In dieser Besprechung sollen offene technische und story-spezifische Fragen gest
 * Licence
 * Registry Pattern
 * Pair Programming
+* Anleitung für die Installation von Unity + Projekt.
+* Issues aus den Fragen und Antworten erstellen.
 
 # Fragen
 ## Technisches
@@ -102,3 +104,21 @@ In dieser Besprechung sollen offene technische und story-spezifische Fragen gest
 * Mehrsprachigkeit soll eingebunden werden, allerdings für den Start nur mit einer Sprache.
 
 ## Story & Gameplay
+### Soll das Spiel in `2D` oder `3D` entwickelt werden?
+* Das Spiel soll in `3D` Stil entwickelt werden.
+
+### Wie groß soll das Spielfeld sein: `Klein`, `Groß` oder `Open-World`?
+* Das Spielfeld soll eher `Groß` sein.
+
+### Welches Thema soll das Map-Design haben: `Wüste`, `Wald`, `Eis`, `Pr0`, `Industry`, `Sci-Fi`, `Unterirdisch` oder `Arena`.
+* Das initiale Thema soll im Stil von `Unterirdisch` entwickelt werden.
+* Weitere Themen sind möglich.
+
+### Welcher Style soll umgesetzt werden: `Dreckig`, `LowPoly`, `Carton` oder `Real`.
+* Der initale Style soll sich an `LowPoly` orientieren.
+
+### Wie viel Prozent der Karte soll mit Ressourcen befüllt werden?
+* Die Karte soll anfänglich mit `10%`Ressourcen befüllt werden.
+
+### Sollen Ressourcen transportiert werden?
+* Einheiten sollen Ressourcen auf jeden Fall transportieren.
