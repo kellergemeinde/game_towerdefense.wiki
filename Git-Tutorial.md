@@ -14,7 +14,7 @@ Ein Git Tutorial anhand von [SmartGit](http://www.syntevo.com/smartgit/)
 
    2. `Enter a file in which to save the key (/c/Users/you/.ssh/id_rsa):[Press enter]`
 
-   3. `Enter passphrase (empty for no passphrase): [Type a passphrase]`
+   3. `Enter passphrase (empty for no passphrase): [Type a passphrase]`<br>
       `Enter same passphrase again: [Type passphrase again]`
 
 ### 4. Upload Key to GitHub
