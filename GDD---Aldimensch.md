@@ -25,6 +25,7 @@ ________________
 
 * Alle Abstimmungsergebnisse (Stand 23.12.17, 23:40) wurden ins GDD mit eingebunden.
 
+
 **1. Overview**
 
 * Genre: Echtzeit Strategie Spiel mit Tower-defence/-attack Aspekt.
@@ -36,3 +37,15 @@ ________________
 
 **2. Core Gameplay Mechanics**
 
+* Spielfläche besteht aus Pfaden
+* Türme stehen an den Pfaden
+* Einheiten laufen auf den Pfaden
+![](https://www.dropbox.com/s/xwgyykhcxx8qxxj/01.png?dl=0)
+* Einheiten werden nicht durch den Spieler kontrolliert
+* Wenn sich Einheiten auf den Pfaden treffen greifen sie sich Simultan an
+* Türme greifen automatisch gegnerische Einheiten im Angriffsradius an
+* Ein Marschall gibt an auf welchem Pfad eine Einheiten läuft
+* Der Spieler kontrolliert den Marschall
+* Benis Resourcen liegen auf dem Pfaden
+* Farmer bauen die Resource Benis ab
+* Der Spieler kann einzelne Farmer zum nächsten Benis node senden um mehr Benis zu erhalten.
