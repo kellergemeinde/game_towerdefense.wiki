@@ -37,15 +37,19 @@ ________________
 
 **2. Core Gameplay Mechanics**
 
-* Spielfläche besteht aus Pfaden
-* Türme stehen an den Pfaden
-* Einheiten laufen auf den Pfaden
-![](https://www.dropbox.com/s/xwgyykhcxx8qxxj/01.png?dl=0)
+* Spielfläche besteht aus Lanes (können mehr als 2 sein)
+* Türme stehen an den Lanes
+* Einheiten laufen auf den Lanes
+![](https://i.imgur.com/iaIJosK.png)
 * Einheiten werden nicht durch den Spieler kontrolliert
-* Wenn sich Einheiten auf den Pfaden treffen greifen sie sich Simultan an
+* Wenn sich Einheiten auf den Lanes treffen greifen sie sich Simultan an
 * Türme greifen automatisch gegnerische Einheiten im Angriffsradius an
-* Ein Marschall gibt an auf welchem Pfad eine Einheiten läuft
+* Ein Marschall gibt an auf welchem Lane eine Einheiten läuft
 * Der Spieler kontrolliert den Marschall
-* Benis Resourcen liegen auf dem Pfaden
+![](https://i.imgur.com/wmYtgzT.png)
+* Benis Resourcen liegen auf dem Lanes
 * Farmer bauen die Resource Benis ab
 * Der Spieler kann einzelne Farmer zum nächsten Benis node senden um mehr Benis zu erhalten.
+![](https://i.imgur.com/4sWnA64.png)
+
+**3. Spiel Ablauf**
