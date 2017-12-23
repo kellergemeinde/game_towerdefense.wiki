@@ -11,17 +11,17 @@ ________________
 
 ________________
 **0. Abstimm Ergebnisse**
-  * Mix aus 2D & 3D, Lowpoly
-  * Kleine Maps
-  * Thema: Pr0, Unterirdisch, Industry
-  * Style Einheiten: Pr0, Fantasy
-  * Simple Turm & Einheiten Mechaniken ist erwünscht.
-  * Simples Game Konzept ist erwünscht
-  * Skillsystem: Truppenart übergreifend
-  * Hauptgebäude soll angedeutet werden
-  * Kamera ist frei drehbar
-  * Story Progression: Aufeinanderfolgende Bosse
-  * Spiellänge: 20 min.
+   * Mix aus 2D & 3D, Lowpoly
+   * Kleine Maps
+   * Thema: Pr0, Unterirdisch, Industry
+   * Style Einheiten: Pr0, Fantasy
+   * Simple Turm & Einheiten Mechaniken ist erwünscht.
+   * Simples Game Konzept ist erwünscht
+   * Skillsystem: Truppenart übergreifend
+   * Hauptgebäude soll angedeutet werden
+   * Kamera ist frei drehbar
+   * Story Progression: Aufeinanderfolgende Bosse
+   * Spiellänge: 20 min.
 
 * Alle Abstimmungsergebnisse (Stand 23.12.17, 23:40) wurden ins GDD mit eingebunden.
 
