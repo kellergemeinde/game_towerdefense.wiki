@@ -10,7 +10,7 @@ ________________
 -Diverse Gratis-Lizenzen für Unity, Blender etc.
 
 ________________
-**0. Abstimm Ergebnisse**
+**0. Abstimmungs Ergebnisse**
    * Mix aus 2D & 3D, Lowpoly
    * Kleine Maps
    * Thema: Pr0, Unterirdisch, Industry
