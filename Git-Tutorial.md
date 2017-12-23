@@ -61,7 +61,7 @@ Ein Git Tutorial anhand von [SmartGit](http://www.syntevo.com/smartgit/)
 
 ### 10. Compare & PullRequest > Pullrequest erstellen
 
-    <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/comparepr.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/comparepr.png" width="100%"></a><br>
+<a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/comparepr.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/comparepr.png" width="100%"></a><br>
 <br><a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/pr.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/pr.png" width="100%"></a>
 
 ### 11. Wait for Review & Continues Integration to approve your changes
