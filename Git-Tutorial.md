@@ -3,10 +3,10 @@ Ein Git Tutorial anhand von [SmartGit](http://www.syntevo.com/smartgit/)
 ### 1. Download & Install [SmartGit](http://www.syntevo.com/smartgit/)
 
 ### 2. Open Git Shell: Menu > Tools > Open Gitshell
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/open_shell.png" width="100%">
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/open_shell.png"> <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/open_shell.png" width="100%"></a>
 
 ### 3. Generate SSH Key [More Info](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/gitshell.png" width="100%">
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/gitshell.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/gitshell.png" width="100%"></a>
 
    1. `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
@@ -34,37 +34,37 @@ Ein Git Tutorial anhand von [SmartGit](http://www.syntevo.com/smartgit/)
    1. Open Clone Dialog
 
    2. Repository URL "git@github.com:kellergemeinde/game_towerdefense.git"
-      <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/clone.png" width="100%">
+      <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/clone.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/clone.png" width="100%"></a>
 
    3. Clonen
-      <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/cloning.png" width="100%">
+      <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/cloning.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/cloning.png" width="100%"></a>
 
 ### 6. Neuen Branch anlegen
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/addbranch.png" width="100%">
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/addbranch.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/addbranch.png" width="100%"></a>
 
    Der Branchname sollte das Issue auf Github referenzieren oder eine aussagekräftigen Namen haben
 
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/newbranch.png" width="100%">
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/newbranch.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/newbranch.png" width="100%"></a>
 
 ### 7. Änderungen durchführen
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/changes.png" width="100%">
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/changes.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/changes.png" width="100%"></a>
 
 ### 8. Änderungen markieren und Commit -> Aussagekräftige Nachricht für Commit
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/markchanges.png" width="100%"><br>
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/markchanges.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/markchanges.png" width="100%"></a><br>
    <br>
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/commit.png" width="100%"><br>
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/commit.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/commit.png" width="100%"></a><br>
    <br>
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/commitmessage.png" width="100%">
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/commitmessage.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/commitmessage.png" width="100%"></a>
 
 ### 9. Branch Pushen
-   <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/push.png" width="100%">
+   <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/push.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/push.png" width="100%"></a>
 
 ### 10. Compare & PullRequest > Pullrequest erstellen
-    <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/comparepr.png" width="100%">
 
-    <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/pr.png" width="100%">
+    <a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/comparepr.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/comparepr.png" width="100%"></a><br>
+<br><a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/pr.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/pr.png" width="100%"></a>
 
 ### 11. Wait for Review & Continues Integration to approve your changes
-    <img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/reviewci.png" width="100%">
+<a href="https://raw.githubusercontent.com/kellergemeinde/game_towerdefense/master/docs/git_tutorial/reviewci.png"><img src="https://github.com/kellergemeinde/game_towerdefense/blob/master/docs/git_tutorial/reviewci.png" width="100%"></a>
 
 ### 12. Auf Master wechseln > und von Punkt 6 wieder anfangen
