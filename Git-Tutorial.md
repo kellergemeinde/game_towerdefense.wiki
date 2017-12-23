@@ -25,4 +25,5 @@ Ein Git Tutorial anhand von [SmartGit](http://www.syntevo.com/smartgit/)
 8. Änderungen markieren und Comitten -> Aussagekräftige Nachricht für Commit
 9. Branch Pushen
 10. Compare & PullRequest > Pullrequest erstellen
-11. Auf Master wechseln > und von Punkt 6 wieder anfangen
+11. Wait for Review & Continues Integration to approve your changes
+12. Auf Master wechseln > und von Punkt 6 wieder anfangen
