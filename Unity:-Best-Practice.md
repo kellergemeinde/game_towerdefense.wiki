@@ -2,27 +2,27 @@
 Please inherit from `Project.Behaviour` instead of `UnityEngine.MonoBehaviour`.
 ```csharp
 namespace Project {
-    public class NewComponent : Behaviour { }
+    public class Example : Behaviour { }
 }
 ```
 # Empty Network Component
 Please inherit from `Project.NetworkBehaviour` instead of `UnityEngine.NetworkBehaviour`.
 ```csharp
 namespace Project {
-    public class NewComponent : NetworkBehaviour{ }
+    public class Example : NetworkBehaviour { }
 }
 ```
 # Empty Class
 Please create your class inside the namespace `Project` followed by your current working path.
 ```csharp
 namespace Project.Folder.Subfolder {
-    public class Example{ }
+    public class Example { }
 }
 ```
 # Empty Struct
 Please create your class inside the namespace `Project` followed by your current working path.
 ```csharp
 namespace Project.Folder.Subfolder {
-    public struct Example{ }
+    public struct Example { }
 }
 ```
