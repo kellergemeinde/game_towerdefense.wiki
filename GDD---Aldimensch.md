@@ -28,12 +28,14 @@ ________________
 
 **1. Overview**
 
+* Spielname: Kellermächte
 * Genre: Echtzeit Strategie Spiel mit Tower-defence/-attack Aspekt.
 * Das Basis Gameplay ist eine Kombination und Ableitung von folgenden Spielen:
    * [What the Hen!](https://youtu.be/zEDDZOmCT84?t=3m23s)
    * [Clash Royale](https://youtu.be/p9RVSkkJTgA)
-* Thema, Setting:
-   * Wir schreiben das Jahr 2060, die Feministinnen haben alle wichtigen Positionen in Politik und Industrie übernommen. Unerwünschte Männer wurde das leben innerhalb der Stadt Oberfläche verboten. So entstand eine parallel Gesellschaft von sogenannten "Kellerkindern". Ohne Hoffnung vegetieren die Kellerkinder in ihre eigenen kleinen Welt, dem Pr0gramm. Ein komplexes Tunnel System aus alten U-Bahn trassen und Kellern. Dort ist der Administrator König und darf über alles bestimmen. Der Administrator wird von seinen Mods beschützt, besiege sie alle und werde selbst zum Admin.
+* Thema, Setting, Story:
+   * Wir schreiben das Jahr 2060, die Feministinnen haben alle wichtigen Positionen in Politik und Industrie übernommen. Unerwünschte Männer wurde das leben innerhalb der Stadt Oberfläche verboten. So entstand eine parallel Gesellschaft von sogenannten "Kellerkindern". Ohne Hoffnung vegetieren die Kellerkinder in ihre eigenen kleinen Welt, dem Pr0gramm. Ein komplexes Tunnel System aus alten U-Bahn trassen und Kellern. Dort ist der Administrator König und darf über alles bestimmen. Der Administrator wird von seinen Mods beschützt, besiege alle Mods und werde selbst zum Admin.
+* Ziel: Erschaffe ein simples und erfrischendes Gamedesign für unsere Zielgruppe "Pr0gramm" User.
 
 **2. Core Gameplay Mechanics**
 
