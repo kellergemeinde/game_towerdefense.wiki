@@ -1,4 +1,4 @@
-# Empty Components
+# Empty Component
 Please inherit from `Project.Behaviour` instead of `UnityEngine.MonoBehaviour`.
 ```csharp
 namespace Project {
@@ -6,7 +6,7 @@ namespace Project {
 }
 ```
 
-# Empty Network Components
+# Empty Network Component
 Please inherit from `Project.NetworkBehaviour` instead of `UnityEngine.NetworkBehaviour`.
 ```csharp
 namespace Project {
