@@ -76,30 +76,40 @@ ________________
 
 * External Producer finden
 
-* Einheiten upgrades
+* Einheiten upgrades - Aufspäteren Sprint verschoben
 
 * Türme
-   * Upgrades
-   * Tower Focus (first/last/Strong)???
-   * Verschiedene Varianten
+   * Upgrades - Aufspäteren Sprint verschoben
+   * Tower Focus (first seen troop) or all manuell focus on one troop
+   * Verschiedene Varianten - Aufspäteren Sprint verschoben
 
-* Spielende?
-   * Durch zerstören des gegnerischen Kellers?
-   * Durch infiltrieren des gegnerischen Keller mit einer Dirne?
+* Spielende
+   * Durch zerstören des gegnerischen Kellers
 
 ________________
 ## 2. Overview
 
 * Theme / Setting / Genre
+ The Styleguide is more important than this document
+
    * Tower Defense
    * Echtzeit-Strategie
-   * pr0gramm-setting
-
+   * pr0gramm-troops
+   * fantasy world (Underground & Industrial)
+   * Tiles aus denen die Welt generiert wird - Für die erste Umsetzung nur Quadartische
+   * Viele realtime Lichter und eine etwas dunkle Karte
+   * Truppen und Türme beleuchten die Karte 
+   * Truppen sind Fantasy Figuren und Pr0 bezogen
 
 * Core Gameplay Mechanics Brief
-   * Jeder Spieler hat einen Keller (Spawn), welcher Einheiten produziert
+   * Jeder Spieler hat einen Keller (Spawn), welcher Einheiten (für +) produziert
+   * Diese Einheiten bauen Rohstoffe auf der Karte ab
    * Zwischen den Kellern befindet sich ein “Labyrinth” in dem das eigentliche Spiel stattfindet
-   * Die Einheiten bauen Ressourcen (Plus) ab und versuchen gegnerische Keller zu erobern[a]
+   * Das Labyrinthartigkeit wird durch die blockierende eigenschaft der Rohstoffe erzeugt - Später auch durch komplexere Strukturen der Karte selbst
+   * Es gibt schwaches Erz, reichhaltiges Erz und reines Erz diese bringen unterschiedlich viel und animieren den Spieler um den Kampf um Positionen mit reines Erz (Wert schwaches = +1, Reichhaltiges = +5, Reines = +10)
+   * Am Anfang des Spieles wird schwaches Erz großflächig auf der Map generiert
+   * Von der Decke bricht wärend des Spieles Reichhaltiges, Reines und Schwaches Erz. Dadurch ist ein Kampf um die Kontrolle des Schlachtfeldes und eine Ausbreitung über einen möglichst großen bereich gefördert. Auch kann dies Truppenwege dynamisch Abschneiden
+   * Der Keller beider Spieler besitzt Türme und besitzt eine Stärke von 5-20 Truppen 
    * Türme dienen als effektivere Verteidigung als Truppen, sind aber dafür auch stationär
 
 
@@ -107,12 +117,11 @@ ________________
    * Windows
    * Mac
    * Linux
-
+   * (Mobile 👍)
 
 * Monetization model
    * Keine Monetarisierung
    * Projekt wird Open Source
-
 
 * Project Scope 
    * Game Time Scale
@@ -156,9 +165,8 @@ ________________
 
 
 * The Elevator Pitch
-A one sentence pitch for your game
-/Pretend that you are pitching your game to an executive in an elevator.  You have less than 60 seconds./
-(siehe Core Gameplay Mechanics)
+Es ist das Fehlende Puzzelteil zwischen Moba und RTS. MIT TÜRMEN! Und jetzt scheiß für 50 Euro in den Aufzug. Schöne Musik hier. Wie geht es eigentlich den Kindern?
+(siehe Core Gameplay Mechanics, ja schau lieber da)
 * Project Description (Brief)
 (Two-Three paragraph description)
 
@@ -175,10 +183,10 @@ ________________
 
 
 ## 3. What sets this project apart?
-   * Reason #1
-   * Reason #2
-   * Reason #3
-   * Reason #4
+   * Es ist besser
+   * Es ist nicht zu groß
+   * Naja irgendwas müssen wir machen
+   * Man kann es seiner Mutter zeigen
 
 
 * Core Gameplay Mechanics (Detailed)
@@ -187,32 +195,31 @@ ________________
    * Einheitenbewegung
       * Truppen können sich in den Gängen frei bewegen
          * Manuell steuerbar
-         * Verschiedene einfache Verhaltensmuster (Ressourcenabbau und transport, Patroullie, Evasive/Defensive/Aggressive Verhaltensmuster)
+         * Durch die Truppe wählt ein Verhaltensmuster bei einer Collision mit einem anderen Einheit, Turm oder Erz (Ressourcenabbau (und transport), Flucht, Aggressiv, Passieren lassen von anderen Truppen)
       * Alle Einheiten verfügen über die einfachen Verhaltensmuster
+      * Später sollen die Einheite eine gewisse Selbstständigkeit und Eigenheit bekommen
    * Truppenkampf
-      * Einheiten bekämpfen sich bei Aufeinandertreffen
       * Schaden, Leben, Rüstungspunkte (Schadensverminderung durch Rüstung a la Starcraft: 1 Rüstungspunkt = 1 weniger Schaden pro Treffer)
-      * How it works /Describe in 2 Paragraphs or less/
+      * Truppen werden langsamer bei Schaden, dies soll eine Flucht erschweren
+      * Heilung existiert erstmal nicht im Spiel
+      * In der ersten Umsetzung existiert nur Nahekampf 
    * Einheiten
-      * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung und Tragekapazität
+      * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung (und Tragekapazität)
       * Verschiedene Einheitentypen existieren mit unterschiedlichen Fähigkeiten und Kosten
          * Typen
-            * Arbeiter (Worker)
+            * Abbauer (Worker)
             * Kämpfer (Soldier)
                * “Berserker” (Berserker)
                * “Tank”
-            * Fernkämpfer (Archer)
-               * Schwach, primärer Zweck sollte Beseitigung von Türmen sein
       * Einheiten spawnen immer aus dem Keller
    * Türme
-      * Türme können auf erhöhtem Terrain platziert werden
-      * Türme müssen durch anwesende Arbeiter gebaut werden (Baugeschwindigkeit vs instant Bau?)
-      * Türme haben die Werte Schaden, Frequenz und Reichweite und beschießen feindliche Truppen (mit Minus)
-      * Tower Focus (first/last/Strong)
+      * Türme können auf erhöhtem Terrain platziert werden, welche sich auf jeder Tile befinden
+      * Türme müssen durch anwesende Arbeiter gebaut werden, der Arbeiter bleibt danach im Turm (Baugeschwindigkeit 5 Sek), der Arbeiter ist in dieser Zeit angreifbar und bei einem sterben wird kein Turm erstellt
+      * Türme haben die Werte Schaden und Reichweite und beschießen feindliche Truppen und Türme 
+      * Tower Focus (first)
    * Ressourcenabbau und Verwaltung
       * Arbeiter bauen Plus ab
-         * Dieses muss erst zum Keller geliefert werden
-      * Blus wird als Benis (digital) gespeichert
+         (* Dieses muss erst zum Keller geliefert werden - Zweiter Entwicklungsschritt)
    * Mehrspieler/KI
       * Wahlweise Spiel gegen Mehrspieler oder KI (oder beides)
          * Lan/Internet
@@ -220,11 +227,9 @@ ________________
 ________________
 
 
-
-
 ## 4. Story and Gameplay
 * Story (Brief)
-   * Dicke schwitzende Klischeepr0grammer bekämpfen sich von ihrem Keller aus in einem Meme-War auf dem Imageboard pr0gramm
+   * Dicke schwitzende Klischeepr0grammer wurden in Fantasiefiguren verwandelt und kämpfen nun wie gewonnt um den Titel der lebenden Legende!
 
 
 * Story (Detailed)
@@ -239,7 +244,7 @@ ________________
 
 
 * Gameplay (Detailed)
-   * Die Spieler versuchen durch geschicktes Ressourcen und Einheitenmanagement die Oberhand zu gewinnen. Hierzu bauen sie den Aufgaben passende Einheiten und geben ihnen (eventuell) selbst direkte Befehle oder Patterns, nach denen sie sich verhalten sollen. Alternativ haben die Einheiten zu Beginn feste Patterns. Demnach findet das meiste Gameplay über die UI statt, Ausnahmen sind Turmplatzierungen und Einheitenbefehle. Die Spieler benötigen Interfaces, um sich über ihre Truppen zu informieren, sei es per Hover in einem (Truppen)kaufmenü als Truppeninfo oder das konkrete Truppenobjekt. [g]
+   * Die Spieler versuchen durch geschicktes Ressourcen und Einheitenmanagement die Oberhand zu gewinnen. Hierzu bauen sie den Aufgaben passende Einheiten und geben ihnen (eventuell) selbst direkte Befehle oder Patterns, nach denen sie sich verhalten sollen. Alternativ haben die Einheiten zu Beginn feste Patterns. Die Spieler benötigen Interfaces, um sich über ihre Truppen zu informieren, Lebensanzeige etc. 
 
 
 
@@ -251,31 +256,22 @@ ________________
 * 2D
    * Texturen
       * Umgebungstexturen
-         * Böden
-         * Himmel
-         * Sichtbegrenzung (optional)
+         * HDR
       * Objekttexturen
-         * Hindernisobjekte
-         * Keller
-         * Plusressource
-         * Minusprojektile
-      * UI
+         * UI
          * Settings
          * UI mit den Einheiten und Gebäuden die ich bauen kann
-   * <etc.>
-
+   * Texturen für 3D Objecte
 
 * 3D
    * Unit List
       * Soldier
-      * Archer
-      * Einheit #3
-      * etc.
+      * Miner
    * Environmental Art Lists
       * Felsklotz #1
-      * Felsklotz #2 
+      * Felsklotz #2
       * Keller
-      * etc.
+      * Tower 
 
 
 * Sound
@@ -341,14 +337,12 @@ ________________
       * Bewegbare Einheiten und Türme sind erstellt
       * Kampf und Abbausystem rudimentär implementiert
 
-
 * Erstellung von UI, Objekten, Sounds und Einbindung dieser
    * Dauer: Eine Woche
       * Menü und Bedienoberfläche für Spieler
       * Graphische Objekte für Einheiten, Türme und Terrain
       * Sounds für die häufigsten Events
       * Anbindung und Test der Sounds und Objekte im Spiel
-
 
 * Abschluss des Kernspiels
    * Dauer: 2-4 Wochen
