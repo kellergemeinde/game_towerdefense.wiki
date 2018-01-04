@@ -1,7 +1,7 @@
 # **Kellermächte**
 _Game Design Document_
 
-*Revision: 1.0.2*
+*Revision: 1.1.0*
 
 ________________
 
@@ -74,43 +74,38 @@ ________________
 * Lobby System
    * Design
 
-* External Producer finden
-
-* Einheiten upgrades - Aufspäteren Sprint verschoben
-
-* Türme
-   * Upgrades - Aufspäteren Sprint verschoben
-   * Tower Focus (first seen troop) or all manuell focus on one troop
-   * Verschiedene Varianten - Aufspäteren Sprint verschoben
-
-* Spielende
-   * Durch zerstören des gegnerischen Kellers
+* Offene Stellen
+   * External Producer 
+   * Lead Artist
+   * Marketing / PR
+   * Human Resources (HR)
 
 ________________
 ## 2. Overview
 
 * Theme / Setting / Genre
- The Styleguide is more important than this document
-
-   * Tower Defense
+   * Tower Defense / moba / strategy
    * Echtzeit-Strategie
    * pr0gramm-troops
    * fantasy world (Underground & Industrial)
-   * Tiles aus denen die Welt generiert wird - Für die erste Umsetzung nur Quadartische
+   * Tiles aus denen die Welt generiert wird - Für die erste Umsetzung nur Quadratische
    * Viele realtime Lichter und eine etwas dunkle Karte
    * Truppen und Türme beleuchten die Karte 
    * Truppen sind Fantasy Figuren und Pr0 bezogen
 
 * Core Gameplay Mechanics Brief
    * Jeder Spieler hat einen Keller (Spawn), welcher Einheiten (für +) produziert
-   * Diese Einheiten bauen Rohstoffe auf der Karte ab
-   * Zwischen den Kellern befindet sich ein “Labyrinth” in dem das eigentliche Spiel stattfindet
-   * Das Labyrinthartigkeit wird durch die blockierende eigenschaft der Rohstoffe erzeugt - Später auch durch komplexere Strukturen der Karte selbst
-   * Es gibt schwaches Erz, reichhaltiges Erz und reines Erz diese bringen unterschiedlich viel und animieren den Spieler um den Kampf um Positionen mit reines Erz (Wert schwaches = +1, Reichhaltiges = +5, Reines = +10)
-   * Am Anfang des Spieles wird schwaches Erz großflächig auf der Map generiert
-   * Von der Decke bricht wärend des Spieles Reichhaltiges, Reines und Schwaches Erz. Dadurch ist ein Kampf um die Kontrolle des Schlachtfeldes und eine Ausbreitung über einen möglichst großen bereich gefördert. Auch kann dies Truppenwege dynamisch Abschneiden
-   * Der Keller beider Spieler besitzt Türme und besitzt eine Stärke von 5-20 Truppen 
+   * Diese Einheiten bauen Rohstoffe auf der Karte ab, ebenfalls Benis (+)
+   * Zwischen den Kellern befindet sich drei lanes in dem das eigentliche Spiel stattfindet
+   * Die Mitte der Map wird durch eine vertikale Ader durchzogen auf der die Ressource Benis verteilt ist
+   * Um über eine lane zum Gegner zu gelangen muss zuerst sämtlicher Benis auf der lane abgebaut werden
+   * Benis wird auf jeder lane nach und nach wieder aufgefüllt
+   * Der Keller beider Spieler besitzt drei Türme 
    * Türme dienen als effektivere Verteidigung als Truppen, sind aber dafür auch stationär
+   * Jeder Spieler baut Einheiten welche, Ressourcen abbauen, gegnerische Einheiten töten, Gebäude zerstören und den 
+     gegnerischen Keller einnehmen
+   * Ist der gegnerische Keller eingenommen hat man das Spiel gewonnen
+   * ![](https://cdn.discordapp.com/attachments/393826565496111114/398189874441748490/000Uberblick.png)
 
 
 * Targeted platforms
@@ -118,16 +113,18 @@ ________________
    * Mac
    * Linux
    * (Mobile 👍)
+   * (Web)
 
 * Monetization model
-   * Keine Monetarisierung
+   * LOOT BOXEN !!!!
+   * Crowdfunding
    * Projekt wird Open Source
 
 * Project Scope 
    * Game Time Scale
       * Geldkosten: 0€
-      * Zeitkosten: ca. ein Monat Gesamtzeit
-   * Team Size
+      * Zeitkosten: ca. ein Monat Gesamtzeit (Neue Zeitplanung drei Monate)
+   * Team
       * Audio Team
          * Astartas
             * Lead Audio
@@ -137,8 +134,6 @@ ________________
          * Sentoris
             * Lead Designer
       * Artist Team
-         * Nalwynn
-            * Lead Artist
          * Thyrean
             * Co-Lead Artist
       * Coding Team
@@ -155,6 +150,10 @@ ________________
          * Zellor
       * External Producer
          * ?
+      * Marketing
+         * ?
+      * HR
+         * ?
    * Keine Kosten für Lizenzen, Hardware, sonstiges
 
 
@@ -162,20 +161,6 @@ ________________
    * pr0gramm
       * Website
       * Thematik des Spiels bezieht sich alleine auf die Meme-Welt des Imageboards, andere Einflüsse ergeben sich daraus.
-
-
-* The Elevator Pitch
-Es ist das Fehlende Puzzelteil zwischen Moba und RTS. MIT TÜRMEN! Und jetzt scheiß für 50 Euro in den Aufzug. Schöne Musik hier. Wie geht es eigentlich den Kindern?
-(siehe Core Gameplay Mechanics, ja schau lieber da)
-* Project Description (Brief)
-(Two-Three paragraph description)
-
-
-* Project Description (Detailed)
-Das Spiel Kellermächte wird über Discord als Kommunikationsmedium und github als Aufgabenboard umgesetzt. Jegliche Arbeit basiert auf freiwilliger Basis und wird nach Scrum umgesetzt. Es wird keine festen Phasen geben, da Arbeitszeiten und Aufgabenannahme willkürlich von den Projektteilnehmern  bestimmt werden. 
-
-
-
 
 
 
