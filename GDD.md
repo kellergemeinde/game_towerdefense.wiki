@@ -144,6 +144,7 @@ ________________
             * Lead Programmer
       * Producer
          * dornhoeschen
+         * HenrySchnee
          * Phil
       * Creative Director
          * Schmidt
@@ -168,43 +169,32 @@ ________________
 
 
 ## 3. What sets this project apart?
-   * Es ist besser
-   * Es ist nicht zu groß
-   * Naja irgendwas müssen wir machen
-   * Man kann es seiner Mutter zeigen
-
+   * Es stellt eine Testphase dar um zu sehen wie viele Arbeitsstunden wir umgesetzt bekommen pro Tag
 
 * Core Gameplay Mechanics (Detailed)
-   * Labyrinth/Spielfläche
+   * Spielfläche
       * 3D
+      * 2 Bases (Keller)
+      * 3 Lanes auf der die Einheiten laufen
+      * Jede Base wird von 3 Türmen beschützt
    * Einheitenbewegung
-      * Truppen können sich in den Gängen frei bewegen
-         * Manuell steuerbar
-         * Durch die Truppe wählt ein Verhaltensmuster bei einer Collision mit einem anderen Einheit, Turm oder Erz (Ressourcenabbau (und transport), Flucht, Aggressiv, Passieren lassen von anderen Truppen)
-      * Alle Einheiten verfügen über die einfachen Verhaltensmuster
-      * Später sollen die Einheite eine gewisse Selbstständigkeit und Eigenheit bekommen
+      * Truppen laufen über die ihnen zugewiesene Lane
+         * Nicht manuell steuerbar
+         * Truppen können angreifen, Ressourcen abbauen und den gegnerischen Keller einnehmen
    * Truppenkampf
       * Schaden, Leben, Rüstungspunkte (Schadensverminderung durch Rüstung a la Starcraft: 1 Rüstungspunkt = 1 weniger Schaden pro Treffer)
-      * Truppen werden langsamer bei Schaden, dies soll eine Flucht erschweren
-      * Heilung existiert erstmal nicht im Spiel
-      * In der ersten Umsetzung existiert nur Nahekampf 
    * Einheiten
       * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung (und Tragekapazität)
       * Verschiedene Einheitentypen existieren mit unterschiedlichen Fähigkeiten und Kosten
          * Typen
             * Abbauer (Worker)
             * Kämpfer (Soldier)
-               * “Berserker” (Berserker)
-               * “Tank”
+            * Bogenschütze (Archer)
       * Einheiten spawnen immer aus dem Keller
    * Türme
-      * Türme können auf erhöhtem Terrain platziert werden, welche sich auf jeder Tile befinden
-      * Türme müssen durch anwesende Arbeiter gebaut werden, der Arbeiter bleibt danach im Turm (Baugeschwindigkeit 5 Sek), der Arbeiter ist in dieser Zeit angreifbar und bei einem sterben wird kein Turm erstellt
-      * Türme haben die Werte Schaden und Reichweite und beschießen feindliche Truppen und Türme 
-      * Tower Focus (first)
+      * Türme schießen auf die dichteste gegnerische Einheit
    * Ressourcenabbau und Verwaltung
-      * Arbeiter bauen Plus ab
-         (* Dieses muss erst zum Keller geliefert werden - Zweiter Entwicklungsschritt)
+      * Jede Einheit kann Ressourcen abbauen, Arbeiter bauen allerdings Blus am schnellsten ab
    * Mehrspieler/KI
       * Wahlweise Spiel gegen Mehrspieler oder KI (oder beides)
          * Lan/Internet
@@ -219,18 +209,18 @@ ________________
 
 * Story (Detailed)
    * Es war einmal vor einer gar nicht allzu langen Zeit auf dem Imageboard pr0gramm.com ...
-   * /Go into as much detail as needs be/
-   * /Spare no detail/
-   * /Use Mind Mapping software to get your point across/
 
 
 * Gameplay (Brief)
-   * <The Summary version of below>
+   * Einheiten erstellen und den Lanes zuweisen
+   * Einheiten bauen Benis in der Mitte der Map ab
+   * Einheiten bekämpfen gegnerische Einheiten
+   * Einheiten bekämpfen Türme und Schilde
+   * Gegnerischer Keller wird eingenommen
 
 
 * Gameplay (Detailed)
-   * Die Spieler versuchen durch geschicktes Ressourcen und Einheitenmanagement die Oberhand zu gewinnen. Hierzu bauen sie den Aufgaben passende Einheiten und geben ihnen (eventuell) selbst direkte Befehle oder Patterns, nach denen sie sich verhalten sollen. Alternativ haben die Einheiten zu Beginn feste Patterns. Die Spieler benötigen Interfaces, um sich über ihre Truppen zu informieren, Lebensanzeige etc. 
-
+   * Es wird immer 1vs1 gespielt, entweder gegen eine KI oder einen anderen Spieler. Das Ziel ist es den gegnerischen Keller einzunehmen. Der Spieler produziert Einheiten, Arbeiter, Bogenschützen und Krieger. Die Einheiten greifen zuerst die gegnerischen Einheiten und Türme an. In der Mitte der Map liegt die Ressource Benis, welche den Weg solange versperrt bis sie abgebaut ist. Ist der Turm auf einer Lane zerstört, so kann der Schild auf der Lane des Gegners angegriffen und zerstört werden. Sobald der Schild zerstört wurde, können die Einheiten in den gegnerischen Keller eindringen und einnehmen, womit das Spiel beendet und gewonnen ist. Durch ein gewonnenes Spiel, gegen einen anderen Spieler, erhöht sich der eigene ELO-Wert, verliert man so sinkt der ELO-Wert (ELO-Werte werden in der Cloud gespeichert).
 
 
 
@@ -252,6 +242,7 @@ ________________
    * Unit List
       * Soldier
       * Miner
+      * Archer
    * Environmental Art Lists
       * Felsklotz #1
       * Felsklotz #2
