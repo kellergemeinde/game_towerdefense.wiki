@@ -244,8 +244,8 @@ ________________
       * Miner
       * Archer
    * Environmental Art Lists
-      * Felsklotz #1
-      * Felsklotz #2
+      * Lane
+      * Benis Resource
       * Keller
       * Tower 
 
@@ -309,9 +309,8 @@ ________________
 ## 6. Schedule
 * Prototyp Spielfeld und Objekte
    * Dauer: 3-4 Tage
-      * Map mit Kellern und Labyrinth existiert
+      * Map mit Kellern existiert
       * Bewegbare Einheiten und Türme sind erstellt
-      * Kampf und Abbausystem rudimentär implementiert
 
 * Erstellung von UI, Objekten, Sounds und Einbindung dieser
    * Dauer: Eine Woche
