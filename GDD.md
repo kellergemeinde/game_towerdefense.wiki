@@ -86,6 +86,7 @@ ________________
 * Theme / Setting / Genre
    * Tower Defense / moba / strategy
    * Echtzeit-Strategie
+   * pr0gramm-setting
    * fantasy world (Underground & Industrial)
    * Tiles aus denen die Welt generiert wird - Für die erste Umsetzung nur Quadratische
    * Viele realtime Lichter und eine etwas dunkle Karte
