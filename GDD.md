@@ -86,25 +86,24 @@ ________________
 * Theme / Setting / Genre
    * Tower Defense / moba / strategy
    * Echtzeit-Strategie
-   * pr0gramm-troops
    * fantasy world (Underground & Industrial)
    * Tiles aus denen die Welt generiert wird - Für die erste Umsetzung nur Quadratische
    * Viele realtime Lichter und eine etwas dunkle Karte
    * Truppen und Türme beleuchten die Karte 
-   * Truppen sind Fantasy Figuren und Pr0 bezogen
+   * Truppen sind Fantasy Figuren 
 
 * Core Gameplay Mechanics Brief
-   * Jeder Spieler hat einen Keller (Spawn), welcher Einheiten (für +) produziert
-   * Diese Einheiten bauen Rohstoffe auf der Karte ab, ebenfalls Benis (+)
+   * Jeder Spieler hat einen Spawn (unterirdisch), welcher Einheiten (für Ressourcen) produziert
+   * Diese Einheiten bauen Rohstoffe auf der Karte ab, eben jene Ressourcen
    * Zwischen den Kellern befindet sich drei lanes in dem das eigentliche Spiel stattfindet
-   * Die Mitte der Map wird durch eine vertikale Ader durchzogen auf der die Ressource Benis verteilt ist
-   * Um über eine lane zum Gegner zu gelangen muss zuerst sämtlicher Benis auf der lane abgebaut werden
-   * Benis wird auf jeder lane nach und nach wieder aufgefüllt
-   * Der Keller beider Spieler besitzt drei Türme 
+   * Die Mitte der Map wird durch eine vertikale Ader durchzogen auf der die Ressource verteilt ist
+   * Um über eine Lane zum Gegner zu gelangen, müssen zuerst sämtliche Ressourcen auf der Lane abgebaut werden
+   * Die Ressourcenader wird auf jeder Lane nach und nach wieder aufgefüllt
+   * Die Spawns beider Spieler besitzen auf jeder Wand, welche die Lanes umschließen, einen Turm 
    * Türme dienen als effektivere Verteidigung als Truppen, sind aber dafür auch stationär
    * Jeder Spieler baut Einheiten welche, Ressourcen abbauen, gegnerische Einheiten töten, Gebäude zerstören und den 
-     gegnerischen Keller einnehmen
-   * Ist der gegnerische Keller eingenommen hat man das Spiel gewonnen
+     gegnerischen Spawn einnehmen
+   * Ist der gegnerische Spawn eingenommen hat man das Spiel gewonnen
    * ![](https://cdn.discordapp.com/attachments/393826565496111114/398189874441748490/000Uberblick.png)
 
 
@@ -174,7 +173,7 @@ ________________
 * Core Gameplay Mechanics (Detailed)
    * Spielfläche
       * 3D
-      * 2 Bases (Keller)
+      * 2 Bases (Unterirdisch/Keller)
       * 3 Lanes auf der die Einheiten laufen
       * Jede Base wird von 3 Türmen beschützt
    * Einheitenbewegung
@@ -190,11 +189,11 @@ ________________
             * Abbauer (Worker)
             * Kämpfer (Soldier)
             * Bogenschütze (Archer)
-      * Einheiten spawnen immer aus dem Keller
+      * Einheiten spawnen immer auf einem niedrigerem Level und müssen erst hochgehen (ursprünglich Kellertreppe)
    * Türme
       * Türme schießen auf die dichteste gegnerische Einheit
    * Ressourcenabbau und Verwaltung
-      * Jede Einheit kann Ressourcen abbauen, Arbeiter bauen allerdings Blus am schnellsten ab
+      * Jede Einheit kann Ressourcen abbauen, Arbeiter bauen allerdings am schnellsten ab
    * Mehrspieler/KI
       * Wahlweise Spiel gegen Mehrspieler oder KI (oder beides)
          * Lan/Internet
@@ -204,23 +203,25 @@ ________________
 
 ## 4. Story and Gameplay
 * Story (Brief)
-   * Dicke schwitzende Klischeepr0grammer wurden in Fantasiefiguren verwandelt und kämpfen nun wie gewonnt um den Titel der lebenden Legende!
+   * Fantasy-setting (Main Theme): -
+   * Pr0gramm-setting: Dicke schwitzende Klischeepr0grammer wurden in Fantasiefiguren verwandelt und kämpfen nun wie gewonnt um den Titel der lebenden Legende!
 
 
 * Story (Detailed)
-   * Es war einmal vor einer gar nicht allzu langen Zeit auf dem Imageboard pr0gramm.com ...
+   * Fantasy-setting(Main Theme): -
+   * pr0gramm-setting: Es war einmal vor einer gar nicht allzu langen Zeit auf dem Imageboard pr0gramm.com ...
 
 
 * Gameplay (Brief)
    * Einheiten erstellen und den Lanes zuweisen
-   * Einheiten bauen Benis in der Mitte der Map ab
+   * Einheiten bauen Ressourcen in der Mitte der Map ab
    * Einheiten bekämpfen gegnerische Einheiten
    * Einheiten bekämpfen Türme und Schilde
-   * Gegnerischer Keller wird eingenommen
+   * Gegnerischer Spawn wird eingenommen
 
 
 * Gameplay (Detailed)
-   * Es wird immer 1vs1 gespielt, entweder gegen eine KI oder einen anderen Spieler. Das Ziel ist es den gegnerischen Keller einzunehmen. Der Spieler produziert Einheiten, Arbeiter, Bogenschützen und Krieger. Die Einheiten greifen zuerst die gegnerischen Einheiten und Türme an. In der Mitte der Map liegt die Ressource Benis, welche den Weg solange versperrt bis sie abgebaut ist. Ist der Turm auf einer Lane zerstört, so kann der Schild auf der Lane des Gegners angegriffen und zerstört werden. Sobald der Schild zerstört wurde, können die Einheiten in den gegnerischen Keller eindringen und einnehmen, womit das Spiel beendet und gewonnen ist. Durch ein gewonnenes Spiel, gegen einen anderen Spieler, erhöht sich der eigene ELO-Wert, verliert man so sinkt der ELO-Wert (ELO-Werte werden in der Cloud gespeichert).
+   * Es wird immer 1vs1 gespielt, entweder gegen eine KI oder einen anderen Spieler. Das Ziel ist es den gegnerischen Keller einzunehmen. Der Spieler produziert Einheiten, Arbeiter, Bogenschützen und Krieger. Die Einheiten greifen zuerst die gegnerischen Einheiten und Türme an. In der Mitte der Map liegen Ressourcen, welche den Weg solange versperren bis sie abgebaut sind. Türme können von Fernkämpfern beseitigt werden, während Nahkämpfer direkt den Schild angreifen, dieser verbraucht mit jedem Treffer, den er abkriegt, Ressourcen des Verteidigenden bis diese auf einen Minimalwert (>0) gefallen sind. Sobald der Schild zerstört wurde, können die Einheiten in den gegnerischen Spawn eindringen und einnehmen, womit das Spiel beendet und gewonnen ist. Falls der Gegner noch Einheiten produziert, können dise den Spawn auch noch hinter dem Schild verteidigen. Durch ein gewonnenes Spiel, gegen einen anderen Spieler, erhöht sich der eigene ELO-Wert, verliert man so sinkt der ELO-Wert (ELO-Werte werden in der Cloud gespeichert).
 
 
 
@@ -245,8 +246,8 @@ ________________
       * Archer
    * Environmental Art Lists
       * Lane
-      * Benis Resource
-      * Keller
+      * Ressource
+      * Spawn (Fantasy: - /pr0gramm: Keller)
       * Tower 
 
 
@@ -296,6 +297,7 @@ ________________
       * Einheit
          * Kampfanimation
          * Bewegungsanimation
+         * Aufstiegsanimation (aus der tiefer gelegenen Spawn-Ebene zur Lane-Ebene)
          * Abbauanimation
          * Bauanimation des Arbeiters 
       * Turm
