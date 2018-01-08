@@ -94,18 +94,21 @@ ________________
    * Truppen sind Fantasy Figuren
 
 * Core Gameplay Mechanics Brief
-   * Jeder Spieler hat einen Spawn, welcher Einheiten (für Ressourcen) produziert
+   * Jeder Spieler hat einen Spawn (Keller), welcher Einheiten für Ressourcen (Benis) produziert
    * Diese Einheiten bauen Rohstoffe auf der Karte ab, eben jene Ressourcen
    * Zwischen den Spawns befinden sich drei (bzw. mehrere) Lanes, in denen das eigentliche Spiel stattfindet
    * Die Mitte der Map wird durch eine vertikale Ader durchzogen auf der die Ressource verteilt ist
    * Um über eine Lane zum Gegner zu gelangen, müssen zuerst sämtliche Ressourcen auf der Lane abgebaut werden
    * Die Ressourcenader wird auf jeder Lane nach und nach wieder aufgefüllt
-   * Die Spawns beider Spieler besitzen auf jeder Wand, welche die Lanes umschließen, einen Turm 
+   * Die Spawns beider Spieler besitzen auf jeder Wand, welche die Lanes umschließen, einen Turm
    * Türme dienen als effektivere Verteidigung als Truppen, sind aber dafür auch stationär
    * Jeder Spieler baut Einheiten welche, Ressourcen abbauen, gegnerische Einheiten töten, Gebäude zerstören und den 
      gegnerischen Spawn einnehmen
+   * Ein Schild hindert gegnerische Truppen am direkten Durchbruch zum Spawn, dieser wird mit Benis gespeist
    * Ist der gegnerische Spawn eingenommen hat man das Spiel gewonnen
    * ![](https://cdn.discordapp.com/attachments/393826565496111114/398189874441748490/000Uberblick.png)
+   * Legende:  1)Keller 2)Turm 3)Schild 4)Benisressource 5)Spielfeld
+            
 
 
 * Targeted platforms
