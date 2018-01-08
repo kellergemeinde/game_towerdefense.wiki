@@ -90,7 +90,7 @@ ________________
    * Tiles aus denen die Welt generiert wird - Für die erste Umsetzung nur Quadratische
    * Viele realtime Lichter und eine etwas dunkle Karte
    * Truppen und Türme beleuchten die Karte 
-   * Truppen sind Fantasy Figuren 
+   * Truppen sind Fantasy Figuren
 
 * Core Gameplay Mechanics Brief
    * Jeder Spieler hat einen Spawn, welcher Einheiten (für Ressourcen) produziert
@@ -202,13 +202,11 @@ ________________
 
 ## 4. Story and Gameplay
 * Story (Brief)
-   * Fantasy-setting (Main Theme): -
    * Pr0gramm-setting: Dicke schwitzende Klischeepr0grammer wurden in Fantasiefiguren verwandelt und kämpfen nun wie gewonnt um den Titel der lebenden Legende!
 
 
 * Story (Detailed)
-   * Fantasy-setting(Main Theme): -
-   * pr0gramm-setting: Es war einmal vor einer gar nicht allzu langen Zeit auf dem Imageboard pr0gramm.com ...
+   * pr0gramm-setting: Die Spieler bekämpfen sich aus ihren Kellern (Spawn) heraus, aus welchen die Spielfiguren per Aufzug auf das Schlachtfeld getragen werden und dort auf ihrer zugewiesenen Lane Benis (Ressourcen) abbauen.
 
 
 * Gameplay (Brief)
