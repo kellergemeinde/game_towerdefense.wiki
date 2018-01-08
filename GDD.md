@@ -161,7 +161,7 @@ ________________
 * Influences (Brief)
    * pr0gramm
       * Website
-      * Thematik des Spiels bezieht sich alleine auf die Meme-Welt des Imageboards, andere Einflüsse ergeben sich daraus.
+      * Thematik des Spiels bezieht sich auf die Meme-Welt des Imageboards, andere Einflüsse ergeben sich daraus.
 
 
 
