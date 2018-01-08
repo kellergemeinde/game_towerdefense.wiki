@@ -93,9 +93,9 @@ ________________
    * Truppen sind Fantasy Figuren 
 
 * Core Gameplay Mechanics Brief
-   * Jeder Spieler hat einen Spawn (unterirdisch), welcher Einheiten (für Ressourcen) produziert
+   * Jeder Spieler hat einen Spawn, welcher Einheiten (für Ressourcen) produziert
    * Diese Einheiten bauen Rohstoffe auf der Karte ab, eben jene Ressourcen
-   * Zwischen den Kellern befindet sich drei lanes in dem das eigentliche Spiel stattfindet
+   * Zwischen den Spawns befinden sich drei (bzw. mehrere) Lanes, in denen das eigentliche Spiel stattfindet
    * Die Mitte der Map wird durch eine vertikale Ader durchzogen auf der die Ressource verteilt ist
    * Um über eine Lane zum Gegner zu gelangen, müssen zuerst sämtliche Ressourcen auf der Lane abgebaut werden
    * Die Ressourcenader wird auf jeder Lane nach und nach wieder aufgefüllt
@@ -173,9 +173,9 @@ ________________
 * Core Gameplay Mechanics (Detailed)
    * Spielfläche
       * 3D
-      * 2 Bases (Unterirdisch/Keller)
+      * 2 Bases 
       * 3 Lanes auf der die Einheiten laufen
-      * Jede Base wird von 3 Türmen beschützt
+      * Jede Base hat auf jeder Trennwand der Lanes einen Turm
    * Einheitenbewegung
       * Truppen laufen über die ihnen zugewiesene Lane
          * Nicht manuell steuerbar
@@ -189,7 +189,6 @@ ________________
             * Abbauer (Worker)
             * Kämpfer (Soldier)
             * Bogenschütze (Archer)
-      * Einheiten spawnen immer auf einem niedrigerem Level und müssen erst hochgehen (ursprünglich Kellertreppe)
    * Türme
       * Türme schießen auf die dichteste gegnerische Einheit
    * Ressourcenabbau und Verwaltung
@@ -297,7 +296,6 @@ ________________
       * Einheit
          * Kampfanimation
          * Bewegungsanimation
-         * Aufstiegsanimation (aus der tiefer gelegenen Spawn-Ebene zur Lane-Ebene)
          * Abbauanimation
          * Bauanimation des Arbeiters 
       * Turm
