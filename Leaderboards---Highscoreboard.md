@@ -12,7 +12,8 @@ ____________________________________
  * Funktionalität evtl. über Entities?
   * Eigenes Attribut bei Gegner Entity sowie Local player
    * Möglicher Pseudo:
-    ```if(enemyTower.destroyed(player1))
+    
+```if(enemyTower.destroyed(player1))
         player.Score += enemyTowerenemyTower.getScore()```
 ____________________________________
 
