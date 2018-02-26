@@ -13,8 +13,8 @@ ____________________________________
   * Eigenes Attribut bei Gegner Entity sowie Local player
    * Möglicher Pseudo:
     
-```if(enemyTower.destroyed(player1))
-        player.Score += enemyTowerenemyTower.getScore()```
+`if(enemyTower.destroyed(player1))
+        player.Score += enemyTowerenemyTower.getScore()`
 ____________________________________
 
 **2. Highscoreboard**
