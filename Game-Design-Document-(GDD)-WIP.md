@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
 
-### 1. Offene Punkte
+### 1. [Offene Punkte](https://github.com/kellergemeinde/game_towerdefense/wiki/Offene-Punkte)
 ### 2. Overview
 * Thema / Setting / Design
 * Gameplay Mechaniken in Worten
