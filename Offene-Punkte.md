@@ -1,3 +1,3 @@
 * Lobby System
-* * Design
-* * * Prototyp
+  * Design
+    * Prototyp
