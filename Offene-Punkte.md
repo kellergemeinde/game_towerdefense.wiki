@@ -1,1 +1,3 @@
-WIP
+* Lobby System
+* * Design
+* * * Prototyp
