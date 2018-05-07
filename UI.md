@@ -1,5 +1,7 @@
 [Zurück](https://github.com/kellergemeinde/game_towerdefense/wiki/Game-Design-Document-(GDD))
 
+Alle UIs sollen richtung FUI (Futuristic Interface Design) gehen, damit es thematisch passt.
+
 ### Main Gameplay UI
 * Anzeige von dem Plus als Zahl
 * Schild von jedem Gate in die UI implementieren (auf der linken Seite)
