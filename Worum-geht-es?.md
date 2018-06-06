@@ -1,6 +1,5 @@
 [Zurück](https://github.com/kellergemeinde/game_towerdefense/wiki/Game-Design-Document-(GDD))
 
-* Es stellt eine Testphase dar um zu sehen wie viele Arbeitsstunden wir umgesetzt bekommen pro Tag
 * Core Gameplay Mechanics (Detailed)
    * Spielfläche
       * 3D
