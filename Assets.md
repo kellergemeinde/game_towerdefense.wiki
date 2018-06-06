@@ -28,26 +28,25 @@
       * Angespannte (Dynamische Clips je nach szene / stimmung ) Version kurz vor dem Sieg eines Spielers?
       * Atmo Loop (kann möglw. auch in Hintergrundmusik untergebracht werden)
    * Sound List (Player)
-      * Sound List (Player)
-         * Einheiten
-            * Bewegung
-            * Rohstoffabbau
-            * Treffer erhalten
-            * Kampf
-            * Tod
-            * Spawn
-            * Tier Upgrade?
-            * Ggf. random sounds um die abwechslung zu wahren
-         * Turm
-            * Schuss
-            * Treffer erhalten
-            * Zerstörung
-            * Bau
-            * Tier Upgrade?
-         * UI Sounds
-            * Anklicken
-            * Starten
-            * TODO...
+       * Einheiten
+          * Bewegung
+          * Rohstoffabbau
+          * Treffer erhalten
+          * Kampf
+          * Tod
+          * Spawn
+          * Tier Upgrade?
+          * Ggf. random sounds um die abwechslung zu wahren
+       * Turm
+          * Schuss
+          * Treffer erhalten
+          * Zerstörung
+          * Bau
+          * Tier Upgrade?
+       * UI Sounds
+          * Anklicken
+          * Starten
+          * TODO...
 * Code
    * Camera Controller	
    * UI
