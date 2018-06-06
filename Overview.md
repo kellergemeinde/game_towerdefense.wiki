@@ -2,9 +2,9 @@
 
 * Theme / Setting / Genre
    * Echtzeit-Strategie
-   * Basement / Industrial / Low Poly / Cyberpunk
+   * Basement / Industrial / ~Low Poly~ / Cyberpunk
    * Die Karte ist in Raster unterteilbar
-   * Truppen sind Fantasy Figuren
+   * Truppen sind Fantasy / Scifi Figuren
 * Core Gameplay Mechanics Brief
    * Jeder Spieler hat einen Spawn (Keller), welcher Einheiten für Ressourcen (Benis) produziert
    * Diese Einheiten bauen Rohstoffe auf der Karte ab, eben jene Ressourcen
@@ -34,7 +34,7 @@
 * Project Scope 
    * Game Time Scale
       * Geldkosten: 0€
-      * Zeitkosten: ca. ein Monat Gesamtzeit (Neue Zeitplanung drei Monate)
+      * Zeitkosten: undefiniert
    * Team TODO 
       * Audio Team
          * Astartas
@@ -71,4 +71,3 @@
    * pr0gramm
       * Website
       * Thematik des Spiels bezieht sich auf die Meme-Welt des Imageboards, andere Einflüsse ergeben sich daraus.
-_______
