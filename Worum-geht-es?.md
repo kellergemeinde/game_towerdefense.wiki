@@ -13,7 +13,7 @@
    * Truppenkampf
       * Schaden, Leben, Rüstungspunkte (Schadensverminderung durch Rüstung a la Starcraft: 1 Rüstungspunkt = 1 weniger Schaden pro Treffer)
    * Einheiten
-      * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung 
+      * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung  - TODO genau definieren - am besten Ecxel 
       * Verschiedene Einheitentypen existieren mit unterschiedlichen Fähigkeiten und Kosten
          * Typen
             * Abbauer (Worker)
