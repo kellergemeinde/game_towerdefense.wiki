@@ -30,20 +30,19 @@ Eine andere Wahl bleibt dir sowieso nicht, er war der einzige Bewerber.
          - Stein auf Stein im Kellerheim.
    * Soldier
       * Biographie:
-      Ein Soldat wie er im Buche steht! Nein, natürlich nicht was Disziplin, Training und Ehre angeht!
-Aber hey, er hat ein ordentliches Kampfgewicht und kann stark zuschlagen. Er ist genau das was man braucht, wenn man einen fremdem Keller einnehmen will!
+      Ein Soldat wie er im Buche steht! Nein, natürlich nicht was Disziplin, Training und Ehre angeht.
+Aber hey, er hat ein ordentliches Kampfgewicht und kann stark zuschlagen. Er ist genau das, was man braucht, wenn man einen fremdem Keller einnehmen will!
       * Sayings:
          - HA! Das reicht für Frankreich!
          - Deus Vult!
-         - Eine schöne Scheide! (Falls Schwert)
+         - Eine schöne Scheide! (falls Schwert)
          - Dfinitiv NSFL!
          - Hiebe statt Liebe!
-         -Wenn Hass nicht hilft, versuchs mit mehr Hass!
+         -Wenn Hass nicht hilft, versuch's mit mehr Hass!
    * Archer
       * Biographie:
       Er kennt sich aus mit Pfeil und Bogen!
-Naja, zumindest weiß er was das ist. Ja, er mag nicht beim ersten Schuss treffen und ja auch nicht beim zweiten, aber er liegt in deinem Budget. Besser als Nichts und im Keller ist es eng genung, sodass auch er trifft.
-Eine andere Wahl bleibt dir sowieso nicht, er war der einzige Bewerber.
+Naja, zumindest weiß er, was das ist. Ja, er mag nicht beim ersten Schuss treffen und ja, auch nicht beim Zweiten, aber er liegt in deinem Budget. Besser als Nichts und im Keller ist es eng genug, sodass auch er trifft.
       * Sayings:
          - Beim ersten Versuch!
          - Aber nicht den Bogen überspannen...
