@@ -7,6 +7,7 @@
       * Objekttexturen
          * UI
          * Settings
+         * Signs
          * UI mit den Einheiten die ich bauen kann
    * Texturen für 3D Objecte
 * 3D
@@ -19,7 +20,6 @@
       * Ressource
       * Spawn (Keller)
       * Tower
-      * Nebel 
 * Sound
    * Style: Synthwave
    * Sound List (Ambient)
