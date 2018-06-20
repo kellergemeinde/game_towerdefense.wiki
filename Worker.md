@@ -1,10 +1,10 @@
 ## Vorschläge:
 ### Biographie:
- *Eine wahre Fachkraft. Der Profi, den du dir die ganze Zeit gewünscht hast!
+Eine wahre Fachkraft. Der Profi, den du dir die ganze Zeit gewünscht hast!
 Steht zumindest in seiner Bewerbung und in seinem Facebook-Profil und wir wissen ja: was im Internet steht, muss stimmen!
 Gib ihm 'ne Chance und 'nen Hammer.
 Eine andere Wahl bleibt dir sowieso nicht, er war der einzige Bewerber.
------------------------------
+
 ### Sayings:
 * Wörk Wörk
 * der Bergfried ist komplett.
