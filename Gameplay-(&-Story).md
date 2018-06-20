@@ -49,3 +49,6 @@ Naja, zumindest weiß er, was das ist. Ja, er mag nicht beim ersten Schuss treff
          - Peng! Voll in die Fresse!
          - Treffer! Versenkt!
          - Headshot!
+         - Komm bloß nicht näher
+         - Eine armlänge Abstand
+         - alle ballern keiner schießt
