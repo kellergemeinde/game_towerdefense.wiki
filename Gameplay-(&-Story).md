@@ -18,4 +18,6 @@
    * [Worker](https://github.com/kellergemeinde/game_towerdefense/wiki/Worker)
    * [Soldier](https://github.com/kellergemeinde/game_towerdefense/wiki/Soldier) 
    * [Archer](https://github.com/kellergemeinde/game_towerdefense/wiki/Archer) 
-      
+   * [Tower](https://github.com/kellergemeinde/game_towerdefense/wiki/Tower)       
+   * [Ressource](https://github.com/kellergemeinde/game_towerdefense/wiki/Ressource)
+   * [Base](https://github.com/kellergemeinde/game_towerdefense/wiki/Base)
