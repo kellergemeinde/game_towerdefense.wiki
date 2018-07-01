@@ -14,10 +14,11 @@
 * Gameplay (Detailed)
    * Es wird immer 1vs1 gespielt, entweder gegen eine KI oder einen anderen Spieler. Das Ziel ist es den gegnerischen Keller einzunehmen. Der Spieler produziert Einheiten, Arbeiter, Bogenschützen und Krieger. Die Einheiten greifen zuerst die gegnerischen Einheiten und Türme an. In der Mitte der Map liegen Ressourcen, welche den Weg solange versperren bis sie abgebaut sind. Türme können von Fernkämpfern beseitigt werden, während Nahkämpfer direkt den Schild angreifen, dieser verbraucht mit jedem Treffer, den er abkriegt, Ressourcen des Verteidigenden bis diese auf einen Minimalwert (>0) gefallen sind. Sobald der Schild zerstört wurde, können die Einheiten in den gegnerischen Spawn eindringen und einnehmen, womit das Spiel beendet und gewonnen ist. Falls der Gegner noch Einheiten produziert, können diese den Spawn auch noch hinter dem Schild verteidigen. Upgrades für Rüstung, Leben, Bewegungsgeschwindigkeit und Schaden sind über das UI, für die Einheiten möglich. Die Upgrades kosten viele Ressourcen.
 
-* Einheiten
+* Objects
    * [Worker](https://github.com/kellergemeinde/game_towerdefense/wiki/Worker)
    * [Soldier](https://github.com/kellergemeinde/game_towerdefense/wiki/Soldier) 
    * [Archer](https://github.com/kellergemeinde/game_towerdefense/wiki/Archer) 
    * [Tower](https://github.com/kellergemeinde/game_towerdefense/wiki/Tower)       
    * [Ressource](https://github.com/kellergemeinde/game_towerdefense/wiki/Ressource)
    * [Base](https://github.com/kellergemeinde/game_towerdefense/wiki/Base)
+   * [Drohne](https://github.com/kellergemeinde/game_towerdefense/wiki/Gameplay:-Drohne-(Kamera))
