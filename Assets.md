@@ -29,11 +29,11 @@
       * Atmo Loop (kann möglw. auch in Hintergrundmusik untergebracht werden)
    * Sound List (Player)
        * Einheiten
-          * Bewegung
+          * Bewegung für schwere und leichte Einheiten
           * Rohstoffabbau
           * Treffer erhalten
           * Kampf
-          * Tod
+          * Tod kaum stöhnen(vielleicht nervig das gestöne)
           * Spawn
           * Tier Upgrade?
           * Ggf. random sounds um die abwechslung zu wahren
@@ -41,12 +41,16 @@
           * Schuss
           * Treffer erhalten
           * Zerstörung
-          * Bau
-          * Tier Upgrade?
+          * Bewegungsgeräusche
        * UI Sounds
           * Anklicken
-          * Starten
-          * TODO...
+       * Schutzschild
+          * idle (richtung plasma schild)
+          * Treffer (idee idle sound etwas lauter machen bei impact)
+          * Initialisierung
+          * Ausfallen (wenn zerstört)
+       * Anouncer sounds
+          * WIP 
 * Code
    * Camera Controller	
    * UI
@@ -77,7 +81,7 @@
          * Bewegungsanimation
          * Abbauanimation
          * Bauanimation des Arbeiters 
-      * Turm
+      * Turm (ist code basiert)
          * Schussanimation
          * Geschützdrehung
          * Aufbauanimation des Turms
