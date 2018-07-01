@@ -13,6 +13,7 @@ Alle UIs sollen richtung FUI (Futuristic Interface Design) gehen, damit es thema
 * Intro welches von 3 los zählt
 * Outro mit einem Knopf um in die Lobby zu kommen
 * Alarm Texturen die auftauchen wenn ein Schild zerstört wurde + Sound
+* Music player
 
 ### Tutorial
 TODO Artists, Programmer, Designer, Writer 
