@@ -64,3 +64,6 @@
 [CI: Additional builds](https://github.com/kellergemeinde/game_towerdefense/issues/14)
 
 [CI: detect build failure](https://github.com/kellergemeinde/game_towerdefense/issues/11)
+
+* Gameplay Ideas
+    * Emergency Defense Ability
