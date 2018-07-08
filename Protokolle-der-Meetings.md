@@ -1,3 +1,20 @@
+### Zusammenfassung 08.07.2018
+- EventSystem mergen (Docu im Wiki)
+- Werbebanner
+    - Maße?
+    - Farbraum?
+    - Reizüberflutung!
+    - png
+- Announcer (Writer)
+    - What should be announced?
+- Minor events as sound notify (Designer)
+    - not annoying
+- Gameplay
+    - Mainmenu as "Masturbatorium"
+    - Updates per Lieferservice
+- DiscordBot
+    - Welcome message with instructions
+
 ### Zusammenfassung 01.07.2018
 - Reviews werden von den Leads der Departments gemacht
 - Erneutes Aussortieren der Inaktiven
