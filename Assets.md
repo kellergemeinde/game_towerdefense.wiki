@@ -5,10 +5,10 @@
       * Umgebungstexturen
          * HDR
       * Objekttexturen
-         * UI
+         * UI ([More](https://github.com/kellergemeinde/game_towerdefense/wiki/UI)) 
          * Settings
-         * Signs
-         * UI mit den Einheiten die ich bauen kann
+         * Signs ([More](https://github.com/kellergemeinde/game_towerdefense/issues/167))
+
    * Texturen für 3D Objecte
 * 3D
    * Unit List
