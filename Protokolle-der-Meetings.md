@@ -1,3 +1,13 @@
+### Zusammenfassung 15.07.2018
+-	Wiki überarbeiten
+      -	Welcome Dokument erstellen
+      - Zeitplan überarbeiten
+-	Design von Ambo wird mit Sentoris besprochen und abgestimmt
+-	Aktiver Programmier bl4ck arbeitet mit
+-	Produktiv Wochenende planen Doodle Umfrage
+      - Ein Milestone setzen dieser wird dann Nach dem Wochenende erreicht
+-	Überlegung fertiges Spiel auf Steam releasen
+
 ### Zusammenfassung 08.07.2018
 - EventSystem mergen (Docu im Wiki)
 - Werbebanner
