@@ -1,3 +1,10 @@
+### Zusammenfassung 22.07.2018
+-	Game Mechanik Vorstellung von Ambo
+-	Story Brief von Ambo
+       -	Story wird an den Jetzigen Stand angepasst 
+-	Ideen aus dem Ideenchannel ins Wiki übernehmen
+
+
 ### Zusammenfassung 15.07.2018
 -	Wiki überarbeiten
       -	Welcome Dokument erstellen
