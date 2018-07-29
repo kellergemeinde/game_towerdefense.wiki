@@ -1,3 +1,8 @@
+### Zusammenfassung 29.07.2018
+-    Kurze Absprache des aktuellen Standes
+-    Aufgaben Absprache
+-    Brainstorming
+
 ### Zusammenfassung 22.07.2018
 -	Game Mechanik Vorstellung von Ambo
 -	Story Brief von Ambo
