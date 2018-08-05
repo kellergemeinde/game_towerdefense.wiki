@@ -1,3 +1,12 @@
+### Zusammenfassung 05.08.18:
+
+- Elevator mehrere Einheiten pro fahrt
+- Ein Elevator pro Lane
+- Elevator Upgrades (Kontinuierlicher spawn z.B. Minions, schneller, etc. )
+- Hauptmenü als Bildschirmwand
+- @Sebi | hrkrx probiert 3d Bildschirme zu modellieren
+
+
 ### Zusammenfassung 29.07.2018
 -    Kurze Absprache des aktuellen Standes
 -    Aufgaben Absprache
