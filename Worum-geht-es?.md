@@ -9,16 +9,17 @@
    * Einheitenbewegung
       * Truppen laufen über die ihnen zugewiesene Lane
          * Nicht manuell steuerbar
-         * Truppen können angreifen, Ressourcen abbauen und den gegnerischen Keller einnehmen
+         * Truppen können angreifen, Ressourcen abbauen und die gegnerische Basis einnehmen
    * Truppenkampf
       * Schaden, Leben, Rüstungspunkte (Schadensverminderung durch Rüstung a la Starcraft: 1 Rüstungspunkt = 1 weniger Schaden pro Treffer)
    * Einheiten
-      * Einheiten haben die Werte Leben, Schaden, Abbaugeschwindigkeit+Bewegungsgeschwindigkeit, Rüstung  - TODO genau definieren - am besten Ecxel 
+      * Einheiten haben die Werte Lauftempo, Rüstung, Verteidigungswert, Angriffschaden, Anfriffstempo, Angriffsreichweite 
       * Verschiedene Einheitentypen existieren mit unterschiedlichen Fähigkeiten und Kosten
          * Typen
             * Abbauer (Worker)
             * Soldat (Melee)
             * Schütze (Ranged)
+            * Unterstützer (Buffer)
    * Türme
       * Türme schießen auf die dichteste gegnerische Einheit
       * Sind seit Beginn da und können nicht gebaut werden
