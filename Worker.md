@@ -12,3 +12,11 @@ Eine andere Wahl bleibt dir sowieso nicht, er war der einzige Bewerber.
 * Welcher Spezialist hat denn diesen Plan entworfen?!
 * Das wird ein Meisterwerk
 * Stein auf Stein im Kellerheim.
+
+### Werte
+* Lauftempo: 
+* Rüstung: 
+* Verteidigungswert:
+* Angriffsschaden:
+* Angriffstempo:
+* Angriffsreichweite:
