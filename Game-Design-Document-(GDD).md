@@ -13,7 +13,7 @@
 ### 4. [Gameplay (& Story)](https://github.com/kellergemeinde/game_towerdefense/wiki/Gameplay-(&-Story))
 * Gameplay in langen Stichpunkten
 ### 5. [Assets](https://github.com/kellergemeinde/game_towerdefense/wiki/Assets)
-* Liste an benötigten Assets
+* Liste an benötigten Assets WIP
 ### 6. [UI](https://github.com/kellergemeinde/game_towerdefense/wiki/UI)
 
 ### 7. [Milestones](https://github.com/kellergemeinde/game_towerdefense/wiki/Milestones)
