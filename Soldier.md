@@ -9,3 +9,11 @@ Aber hey, er hat ein ordentliches Kampfgewicht und kann stark zuschlagen. Er ist
 * Definitiv NSFL!
 * Hiebe statt Liebe!
 * Wenn Hass nicht hilft, versuch's mit mehr Hass!
+
+### Werte
+* Lauftempo: 
+* Rüstung: 
+* Verteidigungswert:
+* Angriffsschaden:
+* Angriffstempo:
+* Angriffsreichweite:
