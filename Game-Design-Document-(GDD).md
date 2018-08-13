@@ -15,13 +15,7 @@
 ### 5. [Assets](https://github.com/kellergemeinde/game_towerdefense/wiki/Assets)
 * Liste an benötigten Assets
 ### 6. [UI](https://github.com/kellergemeinde/game_towerdefense/wiki/UI)
-* Main Gameplay UI
-* Tutorial
-* Main Menu
-* Singleplayer
-* Lobby
-* Wiki
-* Options
-* Credits
-* Login / Registrierung
-### 7. [Uneinhaltbarer Zeitplan](https://github.com/kellergemeinde/game_towerdefense/wiki/Uneinhaltbarer-Zeitplan)
+
+### 7. [Milestones](https://github.com/kellergemeinde/game_towerdefense/wiki/Milestones)
+
+### 8. [Ideensammlung](https://github.com/kellergemeinde/game_towerdefense/wiki/Ideen)
