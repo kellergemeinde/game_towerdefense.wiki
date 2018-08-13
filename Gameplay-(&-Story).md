@@ -1,9 +1,10 @@
 [Zurück](https://github.com/kellergemeinde/game_towerdefense/wiki/Game-Design-Document-(GDD))
 
 * Story (Brief)
-   * Pr0gramm-setting: Dicke schwitzende Klischeepr0grammer wurden in Fantasiefiguren verwandelt und kämpfen nun wie gewohnt um den Titel der lebenden Legende!
+   * Cyberpunk Setting: Es existieren nur noch einige Nationen, die in verschiedenen Verhältnissen zueinander stehen und sich da durch kriegerisch auseinander setzten.
 * Story (Detailed)
-   * pr0gramm-setting: Die Spieler bekämpfen sich aus ihren Kellern (Spawn) heraus, aus welchen die Spielfiguren per Aufzug auf das Schlachtfeld getragen werden und dort auf ihrer zugewiesenen Lane Benis (Ressourcen) abbauen.
+   * Cyberpunk Setting: WIP
+
 * Gameplay (Brief)
    * Einheiten erstellen und den Lanes zuweisen
    * Danach führen sie den Abbau und Angriff automatisch durch
@@ -11,8 +12,10 @@
    * Einheiten bekämpfen gegnerische Einheiten
    * Einheiten bekämpfen Türme und Schilde
    * Gegnerischer Spawn wird eingenommen
+   * Forschen der jeweiligen Verbesserung
+   * Updaten der Türme
 * Gameplay (Detailed)
-   * Es wird immer 1vs1 gespielt, entweder gegen eine KI oder einen anderen Spieler. Das Ziel ist es den gegnerischen Keller einzunehmen. Der Spieler produziert Einheiten, Arbeiter, Bogenschützen und Krieger. Die Einheiten greifen zuerst die gegnerischen Einheiten und Türme an. In der Mitte der Map liegen Ressourcen, welche den Weg solange versperren bis sie abgebaut sind. Türme können von Fernkämpfern beseitigt werden, während Nahkämpfer direkt den Schild angreifen, dieser verbraucht mit jedem Treffer, den er abkriegt, Ressourcen des Verteidigenden bis diese auf einen Minimalwert (>0) gefallen sind. Sobald der Schild zerstört wurde, können die Einheiten in den gegnerischen Spawn eindringen und einnehmen, womit das Spiel beendet und gewonnen ist. Falls der Gegner noch Einheiten produziert, können diese den Spawn auch noch hinter dem Schild verteidigen. Upgrades für Rüstung, Leben, Bewegungsgeschwindigkeit und Schaden sind über das UI, für die Einheiten möglich. Die Upgrades kosten viele Ressourcen. Beobachtet wird das ganze Spiel von Oben in einer leichten Neigung. Dies wird durch eine Drohne serialisiert. Der Spieler sitzt dabei im Keller (Spawn) und steuert diese.
+   * Das Gameplay besteht aus 1 vs. 1 Kämpfen die je nach Story oder Auswahl verschiedene grafische Merkmale der Map haben. Dabei wird im Singleplayer gegen eine KI oder im Multiplayer gegen echte Spieler gespielt. Dabei wählt der Spieler einen Helden aus und kann mit diesem den Kampf bestreiten. Diese Helden besitzen jeweils eigene Fähigkeiten, die Einfluss auf das Spielgeschehen nehmen können. Diese Helden sitzen in ihren Stützpunkten vor ihren Bildschirmen und lenken ihre Truppen auf den Lanes. Wenn eine der Truppen in der Mitte einer Lane angelangt ist, kann sie diese Verteidigen oder abbauen. Wenn diese Endgültig eingenommen wurde, ist die Lane freigegeben zum pushen. Nun geht es darum den gegnerischen Schild/Tower zu zerstören. Wenn das Schild gefallen ist und eine Einheit in den Spawn gelangt. Hat der Spieler gewonnen. Das Gesamte Schauspiel wird von einer Drohne aus der Luft gefilmt und auf ein Monitor in der Basis übertragen.
 
 * Objects
    * [Worker](https://github.com/kellergemeinde/game_towerdefense/wiki/Worker)
