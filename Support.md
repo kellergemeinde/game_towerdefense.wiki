@@ -1,3 +1,8 @@
+## Beschreibung:
+Können in der Partie im Forschungszentrum erforscht und freigeschalten werden.
+Je nach Spezialisierung können sie gewisse Werte von Einheiten Buffen oder Einheiten Heilen.
+
+
 ## Vorschläge:
 ### Biographie:
 Eine wahre Fachkraft. Der Profi, den du dir die ganze Zeit gewünscht hast!
